@@ -1,72 +1,94 @@
 import json
 
+def get_student_data():
+    with open("data.json", "r", encoding="utf-8") as file:
+        student_data = json.load(file)
+    return student_data
 
-# ---------test area---------
-def getStuData():
-    with open("stuData.json", "r", encoding = "utf-8") as f:
-        stuData = json.load(f)
-    return stuData
+def push_student_data(student_data):
+    with open("data.json", "w", encoding="utf-8") as file:
+        json.dump(student_data, file, indent = 2)
 
-def pushStuData(stuData):
-    with open("stuData.json", "w", encoding="utf-8") as f:
-        json.dump(stuData, f)
-# ---------test area----------
-
-def getEditStuData():
+def get_edited_student_data():
     print("請依照指示輸入學生資料，留空為不修改\n")
-    stu_id = input("請輸入欲修改之學生學號（必填）：\n")
-    if stu_id == "":
+    target_student_id = input("請輸入欲修改之學生學號（必填）：\n")
+    
+    if target_student_id == "":
         print("學號不可為空，請重新輸入\n\n")
-        return getEditStuData()
-    if not search_stu_id(stu_id, getStuData()):
+        return get_edited_student_data()
+        
+    if not search_student_id(target_student_id, get_student_data()):
         print("學生不存在於現有名單中，請重新輸入\n\n")
-        return getEditStuData()
+        return get_edited_student_data()
 
-    new_stu_id = input("請輸入該學生之新學號：\n")
-    if search_stu_id(new_stu_id, getStuData()):
-        if new_stu_id == stu_id:
-            new_stu_id = ""
+    new_student_id = input("請輸入該學生之新學號：\n")
+    if search_student_id(new_student_id, get_student_data()):
+        if new_student_id == target_student_id:
+            new_student_id = ""
         else:
-            print(f"此學號 {new_stu_id} 已存在學生，請先修改該學生之學號後重試")
-            return getEditStuData
+            print(f"此學號 {new_student_id} 已存在學生，請先修改該學生之學號後重試")
+            return get_edited_student_data
 
+    new_student_name = input("請輸入該學生之新姓名：\n")
+    new_student_department = input("請輸入該學生之新系所：\n")
     
-    stu_name = input("請輸入該學生之新姓名：\n")
-    stu_department = input("請輸入該學生之新系所：\n")
-    
-    stu_selected_course_id = []
+    new_course_ids = []
     while True:
-        input_id = input("請輸入已修課程編號，輸入0則結束輸入：\n")
-        if input_id == "0":
+        input_course_id = input("請輸入已修課程編號，輸入0則結束輸入：\n")
+        if input_course_id == "0":
             break
-        elif input_id == "":
-            stu_selected_course_id = ""
+        elif input_course_id == "":
+            new_course_ids = ""
             break
         else:
-            stu_selected_course_id.append(input_id)
+            new_course_ids.append(input_course_id)
+
+
+    new_activity_ids = []
+    while True:
+        input_activity_id = input("請輸入活動編號，輸入0則結束輸入：\n")
+        if input_activity_id == "0":
+            break
+        elif input_activity_id == "":
+            new_activity_ids = ""
+            break
+        else:
+            new_activity_ids.append(input_activity_id)
     
-    stu_credit_limit = input("請輸入學分上限：\n")
+    new_credits_max = input("請輸入學分上限：\n")
+    new_credits_min = input("請輸入學分下限：\n")
+    while new_credits_max != "" and new_credits_min != "" and int(new_credits_min) > int(new_credits_max):
+        new_credits_max = input("下限不可大於上限，請重新輸入上限")
+        new_credits_min = input("請重新輸入下限")
 
-    stu_data = {"student_id":new_stu_id, "name":stu_name, "department":stu_department, "selected_course_id":stu_selected_course_id, "credit_limit": stu_credit_limit}
+    edited_student_data = {
+        "student_id": new_student_id, 
+        "name": new_student_name, 
+        "department": new_student_department, 
+        "course_id": new_course_ids,
+        "activity_id": new_activity_ids, 
+        "credits_min": new_credits_min,
+        "credits_max": new_credits_max
+    }
 
-    return stu_data, stu_id
+    return edited_student_data, target_student_id
 
+def search_student_id(student_id, student_data):
+    return any(student_record["student_id"] == student_id for student_record in student_data["students"])
 
-def search_stu_id(stu_id, stuData):
-    return any(d["student_id"] == stu_id for d in stuData["students"])
+def update_student_record(edited_student_data: dict, target_student_id: str, student_data: dict):
+    print(edited_student_data)
+    
+    valid_updates = {key: value for key, value in edited_student_data.items() if value != ""}
 
-def editMain(editStuData:dict, editStuId:str ,stuData:dict):
-    print(editStuData)
-    valid_update = {k: v for k, v in editStuData.items() if v != ""}
-
-    for d in stuData["students"]:
-        if d.get("student_id") == editStuId:
-            d.update(valid_update)
+    for student_record in student_data["students"]:
+        if student_record.get("student_id") == target_student_id:
+            student_record.update(valid_updates)
             break
             
-    print(stuData)
-    
+    print(student_data)
+    push_student_data(student_data)
 
-stuData = getStuData()
-editStuData, stu_id = getEditStuData()
-editMain(editStuData, stu_id, stuData)
+student_data = get_student_data()
+edited_student_data, target_student_id = get_edited_student_data()
+update_student_record(edited_student_data, target_student_id, student_data)
