@@ -22,6 +22,14 @@ def getEditStuData():
         print("學生不存在於現有名單中，請重新輸入\n\n")
         return getEditStuData()
 
+    new_stu_id = input("請輸入該學生之新學號：\n")
+    if search_stu_id(new_stu_id, getStuData()):
+        if new_stu_id == stu_id:
+            new_stu_id = ""
+        else:
+            print(f"此學號 {new_stu_id} 已存在學生，請先修改該學生之學號後重試")
+            return getEditStuData
+
     
     stu_name = input("請輸入該學生之新姓名：\n")
     stu_department = input("請輸入該學生之新系所：\n")
@@ -39,25 +47,23 @@ def getEditStuData():
     
     stu_credit_limit = input("請輸入學分上限：\n")
 
-    stu_data = {"name":stu_name, "department":stu_department, "selected_course_id":stu_selected_course_id, "credit_limit": stu_credit_limit}
+    stu_data = {"student_id":new_stu_id, "name":stu_name, "department":stu_department, "selected_course_id":stu_selected_course_id, "credit_limit": stu_credit_limit}
 
     return stu_data, stu_id
 
 
 def search_stu_id(stu_id, stuData):
-    if stu_id in stuData.keys():
-        return True
-    else:
-        return False
+    return any(d["student_id"] == stu_id for d in stuData["students"])
 
 def editMain(editStuData:dict, editStuId:str ,stuData:dict):
     print(editStuData)
-    edited = []
-    for key, value in editStuData.items():
-        if value != "":
-            stuData[editStuId][key] = value
-            edited.append(key)
-    print(f"已更變{edited}的值")
+    valid_update = {k: v for k, v in editStuData.items() if v != ""}
+
+    for d in stuData["students"]:
+        if d.get("student_id") == editStuId:
+            d.update(valid_update)
+            break
+            
     print(stuData)
     
 
