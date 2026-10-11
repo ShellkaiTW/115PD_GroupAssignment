@@ -65,7 +65,7 @@ def get_edited_student_data():
         "student_id": new_student_id, 
         "name": new_student_name, 
         "department": new_student_department, 
-        "course_id": new_course_ids,
+        "enrolled_class": new_course_ids,
         "activity_id": new_activity_ids, 
         "credits_min": new_credits_min,
         "credits_max": new_credits_max
@@ -89,6 +89,7 @@ def update_student_record(edited_student_data: dict, target_student_id: str, stu
     print(student_data)
     push_student_data(student_data)
 
-student_data = get_student_data()
-edited_student_data, target_student_id = get_edited_student_data()
-update_student_record(edited_student_data, target_student_id, student_data)
+if __name__ == "__main__":
+    student_data = get_student_data()
+    edited_student_data, target_student_id = get_edited_student_data()
+    update_student_record(edited_student_data, target_student_id, student_data)
