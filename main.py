@@ -148,11 +148,13 @@ def handle_add_cli(data: dict):
         cid = input("請輸入課號: ").strip()
         name = input("請輸入課程名稱: ").strip()
         teacher = input("請輸入授課教師: ").strip()
+        classroom = input("請輸入教室 (留空可跳過): ").strip()
         limit = input("請輸入人數上限: ").strip()
         payload = {
             "course_id": cid,
             "course_name": name,
             "teacher": teacher,
+            "classroom": classroom,
             "enrolled": 0,
             "member_limit": int(limit) if limit.isdigit() else 30
         }
