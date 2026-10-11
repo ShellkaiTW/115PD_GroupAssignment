@@ -57,5 +57,6 @@ def del_course(mydel: str, data):
             return f"已刪除課程 { mydel }"
     return f"未找到課程 { mydel } 或是已被刪除"
 
-os.system("cls")
-del_ui()
+if __name__ == "__main__":
+    os.system("cls")
+    del_ui()
