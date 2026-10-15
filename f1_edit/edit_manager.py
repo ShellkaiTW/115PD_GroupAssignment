@@ -1,15 +1,13 @@
-import json
 import edit_student
 import edit_course
 
+import sys
+from pathlib import Path
 
-def get_overall_data():
-    with open("data.json", "r", encoding="utf-8") as f:
-        return json.load(f)
+PROJECT_ROOT = Path(__file__).resolve().parent.parent
+sys.path.append(str(PROJECT_ROOT))
 
-def save_overall_data(data):
-    with open("data.json", "w", encoding="utf-8") as f:
-        json.dump(data, f,ensure_ascii = False ,indent = 2)
+from general_fun import load_json, save_json
 
 def edit_menu():
     while True:
@@ -21,18 +19,18 @@ def edit_menu():
         choice = input()
         
         if choice == "1":
-            full_data = get_overall_data()
+            full_data = load_json("data.json")
 
             edit_student.edit_student_process(full_data)
 
-            save_overall_data(full_data)
+            save_json("data.json", full_data)
 
         elif choice == "2":
-            full_data = get_overall_data()
+            full_data = load_json("data.json")
 
             edit_course.edit_course_process(full_data)
 
-            save_overall_data(full_data)
+            save_json("data.json", full_data)
             
 
         elif choice == "0":

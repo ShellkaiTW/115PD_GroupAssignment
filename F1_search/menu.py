@@ -1,13 +1,20 @@
-import json
 from F1_search import course
 from F1_search import student
-with open("search.json","r",encoding = "utf-8") as f:
-    data = json.load(f)
+
+import sys
+from pathlib import Path
+
+PROJECT_ROOT = Path(__file__).resolve().parent.parent
+sys.path.append(str(PROJECT_ROOT))
+
+from general_fun import load_json, save_json
+
+data = load_json("search.json")
 course_data = data['course']
 student_data = data['student']
 print("========查詢功能========")
-print("[1]課程查詢")
-print("[2]學生查詢")
+print("[1] 課程查詢")
+print("[2] 學生查詢")
 s_c = input("請選擇查詢項目：").strip()
 if s_c == "1":
      id = input("請輸入課程代碼：").strip() or None
@@ -15,8 +22,8 @@ if s_c == "1":
      teacher = input("請輸入教師：").strip() or None
      week = input("請輸入星期：").strip() or None
      section = input("請輸入節次：").strip() or None
-     required = input("請輸入必選修(1為必修，0為選修)：").strip() or None
-     available = input("是否篩選額滿課程(1為是，0為否)：").strip() or None
+     required = input("請輸入必選修 (1為必修，0為選修)：").strip() or None
+     available = input("是否篩選額滿課程 (1為是，0為否)：").strip() or None
 
      res1 = course(course_data,course_id = id,course_name = name,teacher = teacher,week = week,section = section,is_required = required,is_available = available)
      if res1:

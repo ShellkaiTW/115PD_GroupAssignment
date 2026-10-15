@@ -3,8 +3,6 @@
 請不要導入該 model！此為自行測試及 debug 用，main 請調用 f1_del_model.py
 '''
 
-import os
-
 import sys
 from pathlib import Path
 
