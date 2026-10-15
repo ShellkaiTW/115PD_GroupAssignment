@@ -189,69 +189,29 @@
   ],
   "courses": [
     {
+      "course_id": "EE101",
+      "course_name": "基本電學",
+      "credits": 3,
+      "teacher": "劉教授",
+      "member_limit": 50,
+      "enrolled": 0,
+      "class_time": [
+        "34", "35"
+      ],
+      "class_room": "綜合科館101",
+      "is_required": 0
+    },
+    {
       "course_id": "CS101",
       "course_name": "Python程式設計",
       "credits": 3,
       "teacher": "張教授",
       "member_limit": 50,
+      "enrolled": 0,
       "class_time": [
-        {
-          "week": 2,
-          "section": "3"
-        },
-        {
-          "week": 2,
-          "section": "4"
-        },
-        {
-          "week": 2,
-          "section": "5"
-        }
+        "12", "13", "14"
       ],
-      "is_required": 1
-    },
-    {
-      "course_id": "CS102",
-      "course_name": "數位邏輯設計",
-      "credits": 3,
-      "teacher": "王教授",
-      "member_limit": 45,
-      "class_time": [
-        {
-          "week": 4,
-          "section": "2"
-        },
-        {
-          "week": 4,
-          "section": "3"
-        },
-        {
-          "week": 4,
-          "section": "4"
-        }
-      ],
-      "is_required": 1
-    },
-    {
-      "course_id": "MA101",
-      "course_name": "工程數學",
-      "credits": 3,
-      "teacher": "李教授",
-      "member_limit": 60,
-      "class_time": [
-        {
-          "week": 1,
-          "section": "6"
-        },
-        {
-          "week": 1,
-          "section": "7"
-        },
-        {
-          "week": 1,
-          "section": "8"
-        }
-      ],
+      "class_room": "綜合科館102",
       "is_required": 1
     },
     {
@@ -260,64 +220,24 @@
       "credits": 3,
       "teacher": "林教授",
       "member_limit": 55,
+      "enrolled": 0,
       "class_time": [
-        {
-          "week": 3,
-          "section": "2"
-        },
-        {
-          "week": 3,
-          "section": "3"
-        },
-        {
-          "week": 3,
-          "section": "4"
-        }
+        "22", "23", "24"
       ],
+      "class_room": "綜合科館201",
       "is_required": 1
     },
     {
-      "course_id": "CS201",
-      "course_name": "資料結構",
+      "course_id": "MA101",
+      "course_name": "工程數學",
       "credits": 3,
-      "teacher": "陳教授",
-      "member_limit": 50,
+      "teacher": "李教授",
+      "member_limit": 60,
+      "enrolled": 0,
       "class_time": [
-        {
-          "week": 5,
-          "section": "6"
-        },
-        {
-          "week": 5,
-          "section": "7"
-        },
-        {
-          "week": 5,
-          "section": "8"
-        }
+        "46", "47", "48"
       ],
-      "is_required": 1
-    },
-    {
-      "course_id": "MS202",
-      "course_name": "材料熱力學",
-      "credits": 3,
-      "teacher": "黃教授",
-      "member_limit": 45,
-      "class_time": [
-        {
-          "week": 2,
-          "section": "a"
-        },
-        {
-          "week": 2,
-          "section": "b"
-        },
-        {
-          "week": 2,
-          "section": "c"
-        }
-      ],
+      "class_room": "綜合科館202",
       "is_required": 1
     },
     {
@@ -326,20 +246,11 @@
       "credits": 3,
       "teacher": "吳教授",
       "member_limit": 70,
+      "enrolled": 0,
       "class_time": [
-        {
-          "week": 4,
-          "section": "6"
-        },
-        {
-          "week": 4,
-          "section": "7"
-        },
-        {
-          "week": 4,
-          "section": "8"
-        }
+        "51", "52", "53"
       ],
+      "class_room": "綜合科館301",
       "is_required": 1
     },
     {
@@ -348,20 +259,37 @@
       "credits": 3,
       "teacher": "蔡教授",
       "member_limit": 70,
+      "enrolled": 0,
       "class_time": [
-        {
-          "week": 1,
-          "section": "2"
-        },
-        {
-          "week": 1,
-          "section": "3"
-        },
-        {
-          "week": 1,
-          "section": "4"
-        }
+        "16", "17", "18"
       ],
+      "class_room": "共同科館101",
+      "is_required": 1
+    },
+    {
+      "course_id": "CS201",
+      "course_name": "資料結構",
+      "credits": 3,
+      "teacher": "陳教授",
+      "member_limit": 50,
+      "enrolled": 0,
+      "class_time": [
+        "36", "37", "38"
+      ],
+      "class_room": "共同科館102",
+      "is_required": 1
+    },
+    {
+      "course_id": "MS202",
+      "course_name": "材料熱力學",
+      "credits": 3,
+      "teacher": "黃教授",
+      "member_limit": 45,
+      "enrolled": 0,
+      "class_time": [
+        "25", "26", "27"
+      ],
+      "class_room": "科研大樓201",
       "is_required": 1
     },
     {
@@ -370,243 +298,25 @@
       "credits": 2,
       "teacher": "楊教授",
       "member_limit": 60,
+      "enrolled": 0,
       "class_time": [
-        {
-          "week": 3,
-          "section": "6"
-        },
-        {
-          "week": 3,
-          "section": "7"
-        }
+        "41", "42"
       ],
+      "class_room": "科研大樓202",
       "is_required": 1
     },
     {
-      "course_id": "GE102",
-      "course_name": "實用英文",
-      "credits": 2,
-      "teacher": "許教授",
-      "member_limit": 60,
-      "class_time": [
-        {
-          "week": 5,
-          "section": "3"
-        },
-        {
-          "week": 5,
-          "section": "4"
-        }
-      ],
-      "is_required": 1
-    },
-    {
-      "course_id": "CS301",
-      "course_name": "作業系統",
-      "credits": 3,
-      "teacher": "趙教授",
-      "member_limit": 40,
-      "class_time": [
-        {
-          "week": 2,
-          "section": "6"
-        },
-        {
-          "week": 2,
-          "section": "7"
-        },
-        {
-          "week": 2,
-          "section": "8"
-        }
-      ],
-      "is_required": 0
-    },
-    {
-      "course_id": "CS302",
-      "course_name": "計算機組織",
+      "course_id": "EE201",
+      "course_name": "電子學",
       "credits": 3,
       "teacher": "鄭教授",
       "member_limit": 45,
+      "enrolled": 0,
       "class_time": [
-        {
-          "week": 4,
-          "section": "a"
-        },
-        {
-          "week": 4,
-          "section": "b"
-        },
-        {
-          "week": 4,
-          "section": "c"
-        }
+        "56", "57", "58"
       ],
+      "class_room": "宏裕科技大樓301",
       "is_required": 1
-    },
-    {
-      "course_id": "EE101",
-      "course_name": "基本電學",
-      "credits": 3,
-      "teacher": "劉教授",
-      "member_limit": 50,
-      "class_time": [
-        {
-          "week": 1,
-          "section": "a"
-        },
-        {
-          "week": 1,
-          "section": "b"
-        },
-        {
-          "week": 1,
-          "section": "c"
-        }
-      ],
-      "is_required": 0
-    },
-    {
-      "course_id": "MS301",
-      "course_name": "高分子材料",
-      "credits": 3,
-      "teacher": "郭教授",
-      "member_limit": 40,
-      "class_time": [
-        {
-          "week": 3,
-          "section": "a"
-        },
-        {
-          "week": 3,
-          "section": "b"
-        },
-        {
-          "week": 3,
-          "section": "c"
-        }
-      ],
-      "is_required": 0
-    },
-    {
-      "course_id": "MS302",
-      "course_name": "奈米材料",
-      "credits": 3,
-      "teacher": "洪教授",
-      "member_limit": 40,
-      "class_time": [
-        {
-          "week": 5,
-          "section": "a"
-        },
-        {
-          "week": 5,
-          "section": "b"
-        },
-        {
-          "week": 5,
-          "section": "c"
-        }
-      ],
-      "is_required": 0
-    },
-    {
-      "course_id": "GE201",
-      "course_name": "台灣歷史與文化",
-      "credits": 2,
-      "teacher": "曾教授",
-      "member_limit": 80,
-      "class_time": [
-        {
-          "week": 2,
-          "section": "1"
-        },
-        {
-          "week": 2,
-          "section": "2"
-        }
-      ],
-      "is_required": 0
-    },
-    {
-      "course_id": "PE101",
-      "course_name": "體育-籃球",
-      "credits": 1,
-      "teacher": "邱教授",
-      "member_limit": 30,
-      "class_time": [
-        {
-          "week": 4,
-          "section": "5"
-        },
-        {
-          "week": 4,
-          "section": "6"
-        }
-      ],
-      "is_required": 1
-    },
-    {
-      "course_id": "CS401",
-      "course_name": "人工智慧導論",
-      "credits": 3,
-      "teacher": "張教授",
-      "member_limit": 40,
-      "class_time": [
-        {
-          "week": 1,
-          "section": "2"
-        },
-        {
-          "week": 1,
-          "section": "3"
-        },
-        {
-          "week": 1,
-          "section": "4"
-        }
-      ],
-      "is_required": 0
-    },
-    {
-      "course_id": "GE202",
-      "course_name": "科技與社會",
-      "credits": 2,
-      "teacher": "彭教授",
-      "member_limit": 80,
-      "class_time": [
-        {
-          "week": 3,
-          "section": "8"
-        },
-        {
-          "week": 3,
-          "section": "9"
-        }
-      ],
-      "is_required": 0
-    },
-    {
-      "course_id": "CS203",
-      "course_name": "網頁前端設計",
-      "credits": 3,
-      "teacher": "賴教授",
-      "member_limit": 45,
-      "class_time": [
-        {
-          "week": 5,
-          "section": "2"
-        },
-        {
-          "week": 5,
-          "section": "3"
-        },
-        {
-          "week": 5,
-          "section": "4"
-        }
-      ],
-      "is_required": 0
     }
   ]
 }
