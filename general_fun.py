@@ -69,3 +69,105 @@ def clear_screen():
     在 Windows、Linux 及 macOS 上皆可使用。
     """
     subprocess.run(['cls' if os.name == 'nt' else 'clear'], shell=True)
+
+
+def credit_input(placeholder: str, allow_null_string: bool = True):
+    
+    """
+    用於檢查輸入學分的格式並返回轉為float的學分
+    placeholder : 提示輸入詞
+    allow_null_string : 使否允許空字串輸入，若為True且輸入空字串，將return空字串
+    """
+
+    credits = input(placeholder)
+    while True:
+        if credits == "":
+            if allow_null_string:
+                return credits
+            else:
+                print("【錯誤】此欄位不可為空，請輸入學分數！")
+                credits = input(placeholder)
+                continue
+                
+        if credits.lower() == 'q':
+            if not allow_null_string:
+                print("【錯誤】此欄位不可為空，必須輸入學分數才能離開！")
+                credits = input(placeholder)
+                continue
+            return ""
+
+        try:
+            val = float(credits)
+            
+            if val < 0:
+                print("【錯誤】學分數不得為負！")
+                credits = input("請重新輸入，或輸入 'q' 取消並離開：\n")
+                
+            elif val * 2 != int(val * 2):
+                print("【錯誤】學分數只能為大於0之0.5的倍數！")
+                credits = input("請重新輸入，或輸入 'q' 取消並離開：\n")
+                
+            else:
+                return val
+
+        except ValueError:
+            print("【格式錯誤】學分數只能為數字，且為大於0之0.5的倍數！")
+            credits = input("請重新輸入，或輸入 'q' 取消並離開：\n")
+            
+        except Exception as e:
+            print(f"【未知錯誤】發生錯誤：\n{e}\n請聯絡管理員")
+            credits = input("請重新輸入，或輸入 'q' 取消並離開：\n")
+
+
+
+def class_time_input(placeholder: str, allow_null_string: bool = True):
+    class_time_list = []
+    
+    valid_days = "1234567"
+    valid_periods = "123456789abc"
+    
+    class_time = input(placeholder)
+    
+    while True:
+
+        if class_time == "":
+            if class_time_list:
+                return class_time_list
+            else:
+
+                if allow_null_string:
+                    return ""
+                else:
+                    print("【錯誤】此欄位不可為空，請至少輸入一個時段！")
+                    class_time = input(placeholder)
+                    continue
+        
+        if class_time.lower() == 'q':
+            if not class_time_list and not allow_null_string:
+                print("【錯誤】此欄位不可為空，必須至少輸入一節課才能離開！")
+                class_time = input(placeholder)
+                continue
+            return class_time_list if class_time_list else ""
+            
+        class_time = class_time.lower()
+        
+        if len(class_time) != 2 or class_time[0] not in valid_days or class_time[1] not in valid_periods:
+            print("【格式錯誤】請輸入兩碼，例如 41 (週四第1節)、5a (週五第a節)。")
+            class_time = input("請重新輸入，或輸入 'q' 取消並離開：\n")
+            continue
+            
+        if class_time in class_time_list:
+            print(f"【重複輸入】時段 {class_time} 已經在列表中了！")
+            class_time = input("請重新輸入其他時段，或直接按 Enter 結束：\n")
+            continue
+            
+
+        class_time_list.append(class_time)
+        print(f"成功加入：{class_time} (目前課程時段: {class_time_list})")
+        
+
+        class_time = input("請輸入下一個時段（直接按 Enter 結束輸入）：\n")
+
+if __name__ == "__main__":
+    credit = credit_input("輸入學分\n",False)
+    print(credit)
