@@ -3,6 +3,8 @@
 '''
 
 import json
+import subprocess
+import os
 from pathlib import Path
 from typing import Any, Union
 
@@ -60,3 +62,10 @@ def course_conflict(schedule: list) -> Any:
                         return f"{id1} 與 {id2} 在 {t1} 時有衝堂！"
                     
     return "課程無衝堂"
+
+def clear_screen():
+    """
+    用於清除終端機顯示的內容。
+    在 Windows、Linux 及 macOS 上皆可使用。
+    """
+    subprocess.run(['cls' if os.name == 'nt' else 'clear'], shell=True)
