@@ -1,3 +1,11 @@
+import sys
+from pathlib import Path
+
+PROJECT_ROOT = Path(__file__).resolve().parent.parent
+sys.path.append(str(PROJECT_ROOT))
+
+from general_fun import credit_input
+
 def get_edited_student_data(student_data):
     print("請依照指示輸入學生資料，留空為不修改\n")
     target_student_id = input("請輸入欲修改之學生學號（必填）：\n")
@@ -5,11 +13,11 @@ def get_edited_student_data(student_data):
     while target_student_id == "":
         target_student_id = input("學號不可為空，請重新輸入：\n")
         
-    while not search_student_id(target_student_id, student_data):
+    while not is_student_id_in_data(target_student_id, student_data):
         target_student_id = input("學生不存在於現有名單中，請重新輸入：\n")
 
     new_student_id = input("請輸入該學生之新學號：\n")
-    if search_student_id(new_student_id, student_data):
+    if is_student_id_in_data(new_student_id, student_data):
         if new_student_id == target_student_id:
             new_student_id = ""
         else:
@@ -37,7 +45,7 @@ def get_edited_student_data(student_data):
 
     new_activity_ids = []
     while True:
-        input_activity_id = input("請輸入活動編號，輸入0則結束輸入：\n")
+        input_activity_id = input("請輸入活動編號：\n")
 
         if input_activity_id == "":
             if len(new_course_ids) != 0:
@@ -50,8 +58,7 @@ def get_edited_student_data(student_data):
             放活動檢查邏輯
             """
             new_activity_ids.append(input_activity_id)
-    
-    from validator import credit_input
+
 
     new_credits_max = credit_input("請輸入學分上限：\n")
     new_credits_min = credit_input("請輸入學分下限：\n")
@@ -76,7 +83,7 @@ def get_edited_student_data(student_data):
 
     return edited_student_data, target_student_id
 
-def search_student_id(student_id, student_data):
+def is_student_id_in_data(student_id, student_data):
     return any(student_record["student_id"] == student_id for student_record in student_data["students"])
 
 def update_student_record(edited_student_data: dict, target_student_id: str, student_data: dict):
