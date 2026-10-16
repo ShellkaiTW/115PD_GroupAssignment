@@ -194,11 +194,11 @@
       "credits": 3,
       "teacher": "劉教授",
       "member_limit": 50,
-      "enrolled": 0,
+      "enrolled":0,
       "class_time": [
-        "34", "35"
+        "34","35"
       ],
-      "class_room": "綜合科館101",
+      "class_room":"綜科103",
       "is_required": 0
     },
     {
@@ -207,11 +207,11 @@
       "credits": 3,
       "teacher": "張教授",
       "member_limit": 50,
-      "enrolled": 0,
+      "enrolled":0,
       "class_time": [
-        "12", "13", "14"
+        "12","13","14"
       ],
-      "class_room": "綜合科館102",
+      "class_room":"綜科104",
       "is_required": 1
     },
     {
@@ -220,11 +220,11 @@
       "credits": 3,
       "teacher": "林教授",
       "member_limit": 55,
-      "enrolled": 0,
+      "enrolled":0,
       "class_time": [
-        "22", "23", "24"
+        "22","23","24"
       ],
-      "class_room": "綜合科館201",
+      "class_room":"綜科205",
       "is_required": 1
     },
     {
@@ -233,11 +233,11 @@
       "credits": 3,
       "teacher": "李教授",
       "member_limit": 60,
-      "enrolled": 0,
+      "enrolled":0,
       "class_time": [
-        "46", "47", "48"
+        "46","47","48"
       ],
-      "class_room": "綜合科館202",
+      "class_room":"綜科224",
       "is_required": 1
     },
     {
@@ -246,11 +246,11 @@
       "credits": 3,
       "teacher": "吳教授",
       "member_limit": 70,
-      "enrolled": 0,
+      "enrolled":0,
       "class_time": [
-        "51", "52", "53"
+        "51","52","53"
       ],
-      "class_room": "綜合科館301",
+      "class_room":"綜科327",
       "is_required": 1
     },
     {
@@ -259,11 +259,11 @@
       "credits": 3,
       "teacher": "蔡教授",
       "member_limit": 70,
-      "enrolled": 0,
+      "enrolled":0,
       "class_time": [
-        "16", "17", "18"
+        "16","17","18"
       ],
-      "class_room": "共同科館101",
+      "class_room":"共科111",
       "is_required": 1
     },
     {
@@ -272,11 +272,11 @@
       "credits": 3,
       "teacher": "陳教授",
       "member_limit": 50,
-      "enrolled": 0,
+      "enrolled":0,
       "class_time": [
-        "36", "37", "38"
+        "36","37","38"
       ],
-      "class_room": "共同科館102",
+      "class_room":"共科312",
       "is_required": 1
     },
     {
@@ -285,11 +285,11 @@
       "credits": 3,
       "teacher": "黃教授",
       "member_limit": 45,
-      "enrolled": 0,
+      "enrolled":0,
       "class_time": [
-        "25", "26", "27"
+        "25","26","27"
       ],
-      "class_room": "科研大樓201",
+      "class_room":"科研231",
       "is_required": 1
     },
     {
@@ -298,11 +298,11 @@
       "credits": 2,
       "teacher": "楊教授",
       "member_limit": 60,
-      "enrolled": 0,
+      "enrolled":0,
       "class_time": [
-        "41", "42"
+        "41","42"
       ],
-      "class_room": "科研大樓202",
+      "class_room":"科研232",
       "is_required": 1
     },
     {
@@ -311,11 +311,11 @@
       "credits": 3,
       "teacher": "鄭教授",
       "member_limit": 45,
-      "enrolled": 0,
+      "enrolled":0,
       "class_time": [
-        "56", "57", "58"
+        "56","57","58"
       ],
-      "class_room": "宏裕科技大樓301",
+      "class_room":"科研334",
       "is_required": 1
     }
   ],
