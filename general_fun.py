@@ -70,6 +70,18 @@ def clear_screen():
     """
     subprocess.run(['cls' if os.name == 'nt' else 'clear'], shell=True)
 
+def classroom_conflict(classroom: str, class_time: str, data: dict):
+    target_times = [class_time] if isinstance(class_time, str) else list(class_time)
+    has_conflict = False
+
+    for course in data.get("courses", []):
+        if course.get("class_room") == classroom:
+            conflict_times = [t for t in target_times if t in course.get("class_time", [])]
+            if conflict_times:
+                print(f"衝突課程: {course['course_id']} {course['course_name']}, 衝突時段: {conflict_times}")
+                has_conflict = True
+
+    return not has_conflict
 
 def credit_input(placeholder: str, allow_null_string: bool = True):
     
@@ -168,6 +180,6 @@ def class_time_input(placeholder: str, allow_null_string: bool = True):
 
         class_time = input("請輸入下一個時段（直接按 Enter 結束輸入）：\n")
 
-if __name__ == "__main__":
-    credit = credit_input("輸入學分\n",False)
-    print(credit)
+# if __name__ == "__main__":
+#     result = classroom_conflict("科研231", "25", load_json("data.json"))
+#     print(result)
