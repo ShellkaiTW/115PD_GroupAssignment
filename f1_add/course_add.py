@@ -21,7 +21,7 @@ def removeBlank(ls_section: list):
 
 def errMessage(exit_code, debug = False):
     if exit_code is None: return
-    code_dict = {"BLANK", "ID_REAPET", "INPUT_INVALID", "BUSY_TEACHER", "ROOM_NOT_EXISTED", "STUDENTID_REPEAT"}
+    code_dict = {"BLANK", "ID_REAPET", "INPUT_INVALID", "BUSY_TEACHER", "ROOM_NOT_EXISTED", "STUDENT_ID_REPEAT"}
     if (exit_code is str) and (exit_code in code_dict):
         exit_code = code_dict[exit_code]
     meg = {
