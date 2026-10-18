@@ -7,7 +7,11 @@ sys.path.append(str(PROJECT_ROOT))
 from general_fun import credit_input, class_time_input, classroom_conflict
 
 def get_edited_course_data(course_data):
-    target_course_id = input("請輸入欲修改的課程代碼：\n")
+    print("請依照指示輸入課程資料，留空為不修改\n")
+    target_course_id = input("請輸入欲修改的課程代碼(必填)，輸入 0 取消：\n")
+
+    if target_course_id == "0":
+        return "0", "0"
     
     while target_course_id == "":
         target_course_id = input("課程代碼不可留空，請重新輸入：\n")
@@ -80,9 +84,9 @@ def get_edited_course_data(course_data):
     
 
 def update_course_record(edited_course_data: dict, target_course_id: str, course_data:dict):
-    valid_updates = {key: value for key, value in edited_student_data.items() if value != ""}
+    valid_updates = {key: value for key, value in edited_course_data.items() if value != ""}
 
-    for course_record in course["course"]:
+    for course_record in course_data["course"]:
         if course_record.get("course_id") == target_course_id:
             course_data.update(valid_updates)
             break
@@ -93,4 +97,6 @@ def is_course_id_in_data(course_id, course_data):
 
 def edit_course_process(course_data):
     edited_course_data, target_course_id = get_edited_course_data(course_data)
+    if edited_course_data == "0" and target_course_id == "0":
+        return "0"
     update_course_record(edited_course_data, target_course_id, course_data)

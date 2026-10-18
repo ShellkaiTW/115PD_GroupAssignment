@@ -8,7 +8,10 @@ from general_fun import credit_input
 
 def get_edited_student_data(student_data):
     print("請依照指示輸入學生資料，留空為不修改\n")
-    target_student_id = input("請輸入欲修改之學生學號（必填）：\n")
+    target_student_id = input("請輸入欲修改之學生學號（必填），輸入 0 取消：\n")
+
+    if target_student_id == "0":
+        return "0", "0"
     
     while target_student_id == "":
         target_student_id = input("學號不可為空，請重新輸入：\n")
@@ -99,4 +102,8 @@ def update_student_record(edited_student_data: dict, target_student_id: str, stu
 def edit_student_process(student_data):
     
     edited_student_data, target_student_id = get_edited_student_data(student_data)
+
+    if edited_student_data == "0" and target_student_id ==  "0":
+        return "0"
+
     update_student_record(edited_student_data, target_student_id, student_data)
