@@ -18,7 +18,7 @@ def del_ui():
         del_type = input("請選擇要刪除的資料類型：")
         if (del_type == "0"):
             return
-        if (del_type == "1"):
+        elif (del_type == "1"):
             clear_screen()
             stu_list = [f"{s['student_id']} - {s['name']}" for s in data.get('students', [])]
             print(f"=== 刪除學生資料 ===\n當前學生清單：{', '.join(stu_list)}")
@@ -69,6 +69,9 @@ def del_course(mydel: str, data):
             return f"已刪除課程 { mydel }"
     clear_screen()
     return f"未找到課程 { mydel } 或是已被刪除"
+    """
+    未來可能直接從 json file 中的 enrolled 值進行已選人數判斷
+    """
 
 if __name__ == "__main__":
     clear_screen()

@@ -1,5 +1,5 @@
-from course_add import errMessage
-import valid_tool
+from .course_add import errMessage
+from . import valid_tool
 
 def strToInteger(string: str):
     return int(string)

@@ -1,4 +1,4 @@
-import valid_tool
+from . import valid_tool
 
 def instructionToBool(string: str, debug = False):
     if string == 'yes': return True
