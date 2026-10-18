@@ -5,9 +5,21 @@ import re
 def roomInData(room: str, ls_db: list):
     return room in ls_db
 
-def isBusy(sections: list, ls_db: list):
-    for each in sections:
-        if each in ls_db: return True
+def ls_timeInList(ls_main: list, ls_compare: list):
+    for each in ls_main:
+        if each in ls_compare: return True
+    return False
+
+def teacherIsBusy(teacher: str, sections: list, ls_db: list):
+    for each in ls_db:
+        if each["teacher"] == teacher:
+            if ls_timeInList(sections, each["class_time"]): return True
+    return False
+
+def roomIsBusy(room: str, section: list, ls_db: list):
+    for each in ls_db:
+        if each["class_room"] == room:
+            if ls_timeInList(section, each["class_time"]): return True
     return False
 
 def id_isOccupy(id_: str, ls_db: list):
@@ -17,8 +29,12 @@ def id_isOccupy(id_: str, ls_db: list):
 
 def c_validate_id(data: str, ls_db = None):
     if data == "": return 0
-    if len(data) != 9: return 2
+    if len(data) != 6: return 2
     if ls_db is None: ls_db = calldata("c_id")
+    else:
+        temp = list()
+        for each in ls_db: temp.append(each["course_id"])
+        ls_db = temp
     if id_isOccupy(data, ls_db): return 1
     else: return None
 
@@ -26,7 +42,7 @@ def c_validate_name(data: str):
     if data == "": return 0
     else: return None
 
-def c_validate_section(data: list, ls_db = None):
+def c_validate_section(data: list):
     if data == []: return 0
     for each in data:
         if not re.match(r"^[1-7][1-9a-c]$", each): return 1
@@ -34,7 +50,7 @@ def c_validate_section(data: list, ls_db = None):
 
 def c_validate_required(string: str):
     if string == "": return 0
-    if string != 'yes' or string != 'no': return 2
+    if string != 'yes' and string != 'no': return 2
     else: return None
 
 def c_validate_int(integer: str):
@@ -46,24 +62,38 @@ def c_validate_int(integer: str):
 
 def c_validate_credits(credits: str):
     if credits == "": return 0
-    return 2 if (credits * 2 % 1 != 0) else None
+    try:
+        float(credits)
+    except: return 2
+    else: 
+        credits = float(credits)
+        return 2 if (credits * 2 % 1 != 0) else None
 
 def c_validate_teacher(teacher: str, sections: list, ls_db = None):
     if teacher == "": return 0
     if ls_db is None: ls_db = calldata("section", key = teacher)
-    if isBusy(teacher, sections, ls_db): return 3
+    else:
+        temp = list()
+        for each in ls_db: temp.append({"teacher": each["teacher"], "class_time": each["class_time"]})
+        ls_db = temp
+    if teacherIsBusy(teacher, sections, ls_db): return 3
     else: return None
 
-def c_validate_room(room: str, ls_db = None):
+def c_validate_room(room: str, c_section: list, ls_db = None, ls_classroom = None):
     if room == "": return 0
     if ls_db is None: ls_db = calldata("classroom")
-    if not roomInData(room, ls_db): return 4
+    if not roomInData(room, ls_classroom): return 4
+    if roomIsBusy(room, c_section, ls_db): return 6
     else: return None
 
 def s_validate_id(data: str, ls_db = None):
     if data == "": return 0
-    if len(data) != 7: return 2
+    if len(data) != 9: return 2
     if ls_db is None: ls_db = calldata("s_id")
+    else: 
+        temp = list()
+        for each in ls_db: temp.append(each["student_id"])
+        ls_db = tuple(temp)
     if id_isOccupy(data, ls_db): return 5
     else: return None
 
@@ -94,5 +124,5 @@ def s_validate_creditsCap(credits: str):
 def s_validate_enrolled(courses: list):
     if courses == []: return 0
     for each in courses: 
-        if len(each) != 7: return 2
+        if len(each) != 6: return 2
     return None

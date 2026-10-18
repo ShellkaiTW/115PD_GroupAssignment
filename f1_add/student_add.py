@@ -10,9 +10,9 @@ def removeBlank(ls_section: list):
         ls_section.remove("")
     return ls_section
 
-def student_add(ut_flag = False):
+def student_add(ls_db = None, ut_flag = False):
     s_id = input("請輸入學生學號: ")
-    exit_code = valid_tool.s_validate_id(s_id)
+    exit_code = valid_tool.s_validate_id(s_id, ls_db)
     if exit_code is not None:
         errMessage(exit_code)
         return -1
@@ -38,7 +38,7 @@ def student_add(ut_flag = False):
 
     if ut_flag:
         s_enrolled = removeBlank(input("請輸入學生已選課程代號 (一個或多個，以空白分開): ").split())
-        exit_code = s_enrolled(s_enrolled)
+        exit_code = valid_tool.s_validate_enrolled(s_enrolled)
         if exit_code is not None:
             errMessage(exit_code)
             return -1
