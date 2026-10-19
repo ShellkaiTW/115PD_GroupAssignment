@@ -10,6 +10,8 @@ sys.path.append(str(PROJECT_ROOT / "f1_edit"))
 sys.path.append(str(PROJECT_ROOT / "f1_delete"))
 sys.path.append(str(PROJECT_ROOT / "F1_search"))
 sys.path.append(str(PROJECT_ROOT / "f1_search"))
+sys.path.append(str(PROJECT_ROOT / "f1_search"))
+sys.path.append(str(PROJECT_ROOT / "f1_add"))
 
 from general_fun import clear_screen
 
@@ -29,7 +31,7 @@ from f1_edit.edit_manager import edit_menu
 from f1_delete.f1_del_model import del_ui
 
 # 4. 新增模組 (Add，待組員提供入口函式後接入)
-# from f1_add.add_manager import add_ui
+from f1_add.add_ui import add_ui
 
 
 def main():
@@ -57,7 +59,7 @@ def main():
 
         elif choice == "2":
             clear_screen()
-            # add_ui()
+            add_ui()
             print("【提示】新增模組待組員提供入口函式後接入。")
             input("\n按 Enter 鍵返回主選單...")
 
