@@ -19,17 +19,21 @@ def timetable_menu():
         if student_id == "":
             break
 
+        in_data = False
         for student_record in data["students"]:
             if student_record.get("student_id") == student_id:
+                in_data = True
                 timetable.process(student_record)
-                break
-            else:
-                print("找不到該學生之資料")
-                input("按下 Enter 重新輸入...")
+                input("已完成生成課表，按下 Enter 繼續...")
                 clear_screen()
-                continue
-        input("已完成生成課表，按下 Enter 繼續...")
-        clear_screen()
+                break
+        if not in_data:
+            print("找不到該學生之資料")
+            input("按下 Enter 重新輸入...\n")
+            clear_screen()
+            continue
+    
+
 
 if __name__ == "__main__":
     timetable_menu()
