@@ -23,7 +23,7 @@ except ImportError:
         search_menu = None
 
 # 2. 編輯模組 (Edit)
-from f1_edit.edit_manager import edit_menu
+from f1_edit.edit_menu import edit_menu
 
 # 3. 刪除模組 (Delete)
 from f1_delete.f1_del_model import del_ui
