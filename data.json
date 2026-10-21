@@ -319,8 +319,267 @@
       "is_required": 1
     }
   ],
-  "activities":[
-
+  "activities": [
+    {
+      "activity_id": "Act01",
+      "activity_name": "程式設計讀書會",
+      "organizer": "北科大程式設計社",
+      "member_limit": 40,
+      "enrolled":0,
+      "class_time": [
+        "45","46"
+      ],
+      "class_room":"共科411",
+      "date_from": 20261022,
+      "date_due": 20261217
+    },
+    {
+      "activity_id": "Act02",
+      "activity_name": "AI與深度學習實戰講座",
+      "organizer": "資訊工程系學會",
+      "member_limit": 150,
+      "enrolled":0,
+      "class_time": [
+        "36","37"
+      ],
+      "class_room":"科研B2國際會議廳",
+      "date_from": 20261028,
+      "date_due": 20261028
+    },
+    {
+      "activity_id": "Act03",
+      "activity_name": "半導體製程專班招生說明會",
+      "organizer": "半導體製程與設備學位學程",
+      "member_limit": 80,
+      "enrolled":0,
+      "class_time": [
+        "23","24"
+      ],
+      "class_room":"科研231",
+      "date_from": 20261027,
+      "date_due": 20261027
+    },
+    {
+      "activity_id": "Act04",
+      "activity_name": "新起點國際交換生留學講座",
+      "organizer": "國際事務處",
+      "member_limit": 90,
+      "enrolled":0,
+      "class_time": [
+        "53","54"
+      ],
+      "class_room":"六教哈佛講堂",
+      "date_from": 20261030,
+      "date_due": 20261030
+    },
+    {
+      "activity_id": "Act05",
+      "activity_name": "PBL創新設計思考工作坊",
+      "organizer": "教務處教學資源中心",
+      "member_limit": 48,
+      "enrolled":0,
+      "class_time": [
+        "15","16"
+      ],
+      "class_room":"二教103",
+      "date_from": 20261102,
+      "date_due": 20261123
+    },
+    {
+      "activity_id": "Act06",
+      "activity_name": "開源軟體與Git版本控制研習",
+      "organizer": "計算機與網路中心",
+      "member_limit": 60,
+      "enrolled":0,
+      "class_time": [
+        "27","28"
+      ],
+      "class_room":"六教424",
+      "date_from": 20261103,
+      "date_due": 20261117
+    },
+    {
+      "activity_id": "Act07",
+      "activity_name": "英語即席口譯模擬實務坊",
+      "organizer": "應用英文系",
+      "member_limit": 40,
+      "enrolled":0,
+      "class_time": [
+        "33","34"
+      ],
+      "class_room":"共科401",
+      "date_from": 20261104,
+      "date_due": 20261125
+    },
+    {
+      "activity_id": "Act08",
+      "activity_name": "3D列印與雷射切割創客體驗營",
+      "organizer": "文化事業發展系",
+      "member_limit": 25,
+      "enrolled":0,
+      "class_time": [
+        "47","48"
+      ],
+      "class_room":"共科615",
+      "date_from": 20261105,
+      "date_due": 20261119
+    },
+    {
+      "activity_id": "Act09",
+      "activity_name": "延展實境XR互動媒體體驗展",
+      "organizer": "互動設計系",
+      "member_limit": 35,
+      "enrolled":0,
+      "class_time": [
+        "55","56"
+      ],
+      "class_room":"光華402",
+      "date_from": 20261106,
+      "date_due": 20261120
+    },
+    {
+      "activity_id": "Act10",
+      "activity_name": "校園黑客松競賽隊伍說明會",
+      "organizer": "電資學院",
+      "member_limit": 150,
+      "enrolled":0,
+      "class_time": [
+        "17","18"
+      ],
+      "class_room":"先鋒303階梯教室",
+      "date_from": 20261109,
+      "date_due": 20261109
+    },
+    {
+      "activity_id": "Act11",
+      "activity_name": "全英語EMI簡報表達訓練營",
+      "organizer": "雙語化學習推動中心",
+      "member_limit": 55,
+      "enrolled":0,
+      "class_time": [
+        "25","26"
+      ],
+      "class_room":"共科714",
+      "date_from": 20261110,
+      "date_due": 20261201
+    },
+    {
+      "activity_id": "Act12",
+      "activity_name": "資訊安全與CTF攻防演練社課",
+      "organizer": "資安研究社",
+      "member_limit": 60,
+      "enrolled":0,
+      "class_time": [
+        "3a","3b"
+      ],
+      "class_room":"共科313",
+      "date_from": 20261111,
+      "date_due": 20261216
+    },
+    {
+      "activity_id": "Act13",
+      "activity_name": "科技業履歷健診與模擬面試",
+      "organizer": "學務處職涯發展中心",
+      "member_limit": 80,
+      "enrolled":0,
+      "class_time": [
+        "43","44"
+      ],
+      "class_room":"三教203",
+      "date_from": 20261112,
+      "date_due": 20261112
+    },
+    {
+      "activity_id": "Act14",
+      "activity_name": "桌球社期中友誼積分賽",
+      "organizer": "桌球社",
+      "member_limit": 50,
+      "enrolled":0,
+      "class_time": [
+        "62","63","64"
+      ],
+      "class_room":"中正館B1桌球室",
+      "date_from": 20261114,
+      "date_due": 20261114
+    },
+    {
+      "activity_id": "Act15",
+      "activity_name": "秋季校園民歌音樂晚會",
+      "organizer": "采音吉他社",
+      "member_limit": 350,
+      "enrolled":0,
+      "class_time": [
+        "5a","5b","5c"
+      ],
+      "class_room":"綜科1F世雄感恩演藝廳",
+      "date_from": 20261120,
+      "date_due": 20261120
+    },
+    {
+      "activity_id": "Act16",
+      "activity_name": "永續綠建築與都市設計論壇",
+      "organizer": "建築系學會",
+      "member_limit": 100,
+      "enrolled":0,
+      "class_time": [
+        "13","14"
+      ],
+      "class_room":"設計館853演講廳",
+      "date_from": 20261123,
+      "date_due": 20261123
+    },
+    {
+      "activity_id": "Act17",
+      "activity_name": "高分子材料產學研發座談會",
+      "organizer": "分子科學與工程系",
+      "member_limit": 55,
+      "enrolled":0,
+      "class_time": [
+        "22","23"
+      ],
+      "class_room":"分子2F演講廳",
+      "date_from": 20261124,
+      "date_due": 20261124
+    },
+    {
+      "activity_id": "Act18",
+      "activity_name": "智慧機器人ROS系統實作坊",
+      "organizer": "機械工程系學會",
+      "member_limit": 60,
+      "enrolled":0,
+      "class_time": [
+        "37","38"
+      ],
+      "class_room":"綜科115",
+      "date_from": 20261125,
+      "date_due": 20261209
+    },
+    {
+      "activity_id": "Act19",
+      "activity_name": "英語戲劇冬季公演彩排",
+      "organizer": "應用英文系學會",
+      "member_limit": 70,
+      "enrolled":0,
+      "class_time": [
+        "4a","4b"
+      ],
+      "class_room":"共科715",
+      "date_from": 20261203,
+      "date_due": 20261217
+    },
+    {
+      "activity_id": "Act20",
+      "activity_name": "計算機程式設計期末專題發表會",
+      "organizer": "資訊工程系",
+      "member_limit": 160,
+      "enrolled":0,
+      "class_time": [
+        "56","57","58"
+      ],
+      "class_room":"綜科B1第二演講廳",
+      "date_from": 20261225,
+      "date_due": 20261225
+    }
   ],
   "classrooms": {
     "第一教學大樓": {
