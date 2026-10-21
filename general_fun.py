@@ -6,7 +6,7 @@ import json
 import subprocess
 import os
 from pathlib import Path
-from typing import Any, Union
+from typing import Any, Union, Dict, List
 
 PathLike = Union[str, Path] # 定義路徑型別別名
 
@@ -40,6 +40,9 @@ def load_json(file_path: PathLike, default: Any = None) -> Any:
     with open(path, "r", encoding="utf-8") as f:
         return json.load(f)
 
+'''
+該衝堂檢查函式暫時禁用，可至第 190 行查看新的實現方法
+
 def course_conflict(schedule: list) -> Any:
     """
     注意：list 格式為暫定使用，之後可能會更改成使用 dict 格式。
@@ -62,6 +65,7 @@ def course_conflict(schedule: list) -> Any:
                         return f"{id1} 與 {id2} 在 {t1} 時有衝堂！"
                     
     return "課程無衝堂"
+'''
 
 def clear_screen():
     """
@@ -183,3 +187,63 @@ def class_time_input(placeholder: str, allow_null_string: bool = True):
 # if __name__ == "__main__":
 #     result = classroom_conflict("科研231", "25", load_json("data.json"))
 #     print(result)
+
+# ---------------------------------------
+# 以下函式可用於時間衝突判斷 (包含課程及活動)
+# 實際使用案例可參考 courses_selection.py
+# ---------------------------------------
+
+def get_student_courses(students_data: List[Dict[str, Any]], student_id: str) -> Union[List[str], None]:
+    """
+    從學生資料庫中取得指定學生的已選課程清單。
+    student_data 為 JSON 在經過過濾 students 後的資料。
+    可使用：[json].get("students", [])。
+    student_id 為學生學號。
+    回傳：已選課程 ID 的 List；若找不到學生則回傳 None。
+    """
+    for student in students_data:
+        if student.get("student_id") == student_id:
+            return student.get("course_id", [])
+    return None
+
+def get_student_actvities(students_data: List[Dict[str, Any]], student_id: str) -> Union[List[str], None]:
+    """
+    從學生資料庫中取得指定學生的已登記活動清單。
+    student_data 為 JSON 在經過過濾 students 後的資料。
+    可使用：[json].get("students", [])。
+    student_id 為學生學號。
+    回傳：已選活動 ID 的 List；若找不到學生則回傳 None。
+    """
+    for student in students_data:
+        if student.get("student_id") == student_id:
+            return student.get("activity_id", [])
+    return None
+
+
+def build_time_map(data: List[Dict[str, Any]], data_type: str) -> Dict[str, List[str]]:
+    """
+    課程 / 活動資料轉換為 {id: [time]} 的字典格式，以便後續查詢。
+    可透過 data_type (course / activity) 來選擇要建立課程還是活動的 time map。
+    """
+    time_map = {}
+
+    if (data_type == "course"):
+        for course in data:
+            time_map[course.get("course_id")] = course.get("class_time", [])
+        return time_map
+    
+    elif (data_type == "activity"):
+        for activities in data:
+            time_map[activities.get("activity_id")] = activities.get("activity_time", [])
+        return time_map
+
+def find_time_overlap(times_a: List[str], times_b: List[str]) -> List[str]:
+    """
+    比對兩個時間列表是否有重疊，用於時間衝突檢查。
+    回傳: 重疊時段的 List (例如 ["14", "15"])；若無重疊則回傳空 List。
+    """
+    overlap_times = []
+    for t in times_a:
+        if t in times_b:
+            overlap_times.append(t)
+    return overlap_times
