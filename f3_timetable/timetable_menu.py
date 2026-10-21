@@ -23,7 +23,7 @@ def timetable_menu():
         for student_record in data["students"]:
             if student_record.get("student_id") == student_id:
                 in_data = True
-                timetable.process(student_record)
+                timetable.process(data, student_record)
                 input("已完成生成課表，按下 Enter 繼續...")
                 clear_screen()
                 break
