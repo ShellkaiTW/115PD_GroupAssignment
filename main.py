@@ -1,3 +1,4 @@
+
 import sys
 from pathlib import Path
 
@@ -5,11 +6,12 @@ from pathlib import Path
 PROJECT_ROOT = Path(__file__).resolve().parent
 sys.path.append(str(PROJECT_ROOT))
 
-# 將各子模組資料夾加入 sys.path，解決跨模組找不到內部檔案的問題 (如 edit_student)
+# 加入各子模組資料夾，解決跨模組匯入問題
 sys.path.append(str(PROJECT_ROOT / "f1_edit"))
 sys.path.append(str(PROJECT_ROOT / "f1_delete"))
 sys.path.append(str(PROJECT_ROOT / "F1_search"))
 sys.path.append(str(PROJECT_ROOT / "f1_search"))
+sys.path.append(str(PROJECT_ROOT / "f3_timetable"))
 
 from general_fun import clear_screen
 
@@ -17,10 +19,7 @@ from general_fun import clear_screen
 try:
     from F1_search.menu import search_menu
 except ImportError:
-    try:
-        from F1_search.menu import search_menu
-    except ImportError:
-        search_menu = None
+    search_menu = None
 
 # 2. 編輯模組 (Edit)
 from f1_edit.edit_menu import edit_menu
@@ -28,23 +27,29 @@ from f1_edit.edit_menu import edit_menu
 # 3. 刪除模組 (Delete)
 from f1_delete.f1_del_model import del_ui
 
-# 4. 新增模組 (Add，待組員提供入口函式後接入)
+# 4. 新增模組 (Add)
 from f1_add.menu import add_ui
+
+# 5. F3 個人課表 (Timetable)
+from f3_timetable.timetable_menu import timetable_menu
+
 
 def main():
     while True:
         clear_screen()
+
         print("\n=========================================")
-        print("    國立臺北科技大學 選課排課系統 (F1)     ")
+        print("    國立臺北科技大學 選課排課系統     ")
         print("=========================================")
         print("[1] 查詢模組 (Search)")
         print("[2] 新增模組 (Add)")
         print("[3] 編輯模組 (Edit)")
         print("[4] 刪除模組 (Delete)")
+        print("[5] 個人課表 (Timetable)")
         print("[0] 結束系統")
         print("=========================================")
 
-        choice = input("請選擇功能代號 (0-4)：").strip()
+        choice = input("請選擇功能代號 (0-5)：").strip()
 
         if choice == "1":
             clear_screen()
@@ -66,6 +71,10 @@ def main():
             clear_screen()
             del_ui()
 
+        elif choice == "5":
+            clear_screen()
+            timetable_menu()
+
         elif choice == "0":
             clear_screen()
             print("系統已安全關閉，感謝使用！")
@@ -74,6 +83,7 @@ def main():
         else:
             print("無效代號，請按 Enter 重新選擇...")
             input()
+
 
 if __name__ == "__main__":
     main()
