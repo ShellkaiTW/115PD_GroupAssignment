@@ -1,8 +1,3 @@
-'''
-DEVELOPER DEMO
-目前可直接執行預覽，但還不可調用
-'''
-
 import sys
 from pathlib import Path
 
@@ -140,7 +135,7 @@ def print_result(data, result, stu_id, credits):
         print(f"目前學分：{credits[0]}")
         print(f"加選後學分：{credits[1]}")
         print(f"學分上限：{max_credits}")
-        
+
 '''
 # ==========================================
 # 測試執行區塊
