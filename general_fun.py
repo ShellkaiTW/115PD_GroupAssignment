@@ -1,5 +1,6 @@
 '''
-此 Python file 為存放通用 function 的地方，可自行新增通用 function 或導入來呼叫
+此 Python file 為存放通用 function 的地方
+可自行新增通用 function 或導入來呼叫
 '''
 
 import json
@@ -188,10 +189,10 @@ def class_time_input(placeholder: str, allow_null_string: bool = True):
 #     result = classroom_conflict("科研231", "25", load_json("data.json"))
 #     print(result)
 
-# ---------------------------------------
-# 以下函式可用於時間衝突判斷 (包含課程及活動)
-# 實際使用案例可參考 courses_selection.py
-# ---------------------------------------
+# ---------------------------------------------------
+# 以下函式可用於課表衝突判斷 (包含課程及活動)
+# 實際使用案例可參考 F2 model 中的 courses_selection.py
+# ---------------------------------------------------
 
 def get_student_courses(students_data: List[Dict[str, Any]], student_id: str) -> Union[List[str], None]:
     """
@@ -234,7 +235,7 @@ def build_time_map(data: List[Dict[str, Any]], data_type: str) -> Dict[str, List
     
     elif (data_type == "activity"):
         for activities in data:
-            time_map[activities.get("activity_id")] = activities.get("activity_time", [])
+            time_map[activities.get("activity_id")] = activities.get("class_time", [])
         return time_map
 
 def find_time_overlap(times_a: List[str], times_b: List[str]) -> List[str]:
@@ -247,3 +248,73 @@ def find_time_overlap(times_a: List[str], times_b: List[str]) -> List[str]:
         if t in times_b:
             overlap_times.append(t)
     return overlap_times
+
+def build_name_map(data: List[Dict[str, Any]], data_type: str) -> Dict[str, str]:
+    """
+    課程 / 活動資料轉換為 {id: name} 的字典格式，以便查詢名稱。
+    """
+    name_map = {}
+
+    if data_type == "course":
+        for item in data:
+            name_map[item.get("course_id")] = item.get("course_name", "")
+
+    elif data_type == "activity":
+        for item in data:
+            name_map[item.get("activity_id")] = item.get("activity_name", "")
+    return name_map
+
+def build_credit_map(courses_data: List[Dict[str, Any]]) -> Dict[str, int]:
+    """
+    課程資料轉換為 {id: credits} 的字典格式，以便查詢學分。
+    """
+    credit_map = {}
+    for course in courses_data:
+        # default credits = 0，避免引發計算錯誤
+        credit_map[course.get("course_id")] = course.get("credits", 0)
+    return credit_map
+
+def format_time_codes(time_list: List[str]) -> str:
+    """
+    將時間代碼陣列轉換為具體日期格式。
+    例如: ["14", "15", "24"] -> "星期一第 4、5 節，星期二第 4 節"
+    """
+    day_map = {'1': '一', '2': '二', '3': '三', '4': '四', '5': '五', '6': '六', '7': '日'}
+    
+    # 按照星期幾進行分組，結果會像是 {'1': ['4', '5'], '2': ['4']}
+    grouped = {}
+    for t in time_list:
+        if len(t) >= 2:
+            day = t[0]
+            period = t[1:]
+            if day not in grouped:
+                grouped[day] = []
+            grouped[day].append(period)
+            
+    # 將分組好的資料組合合成字串
+    result_parts = []
+    for day, periods in grouped.items():
+        day_str = day_map.get(day, day)
+        periods_str = "、".join(periods)
+        result_parts.append(f"星期{day_str}第 {periods_str} 節")
+        
+    return "，".join(result_parts)
+
+def add_course_and_save(data: dict, file_path: str, stu_id: str, new_c_id: str):
+    """
+    將新課程加入學生的已選清單，並利用通用的 save_json 寫回 JSON 檔案。
+    """
+    # 在記憶體中找到學生並更新 course_id 陣列
+    students_data = data.get("students", [])
+    for student in students_data:
+        if student.get("student_id") == stu_id:
+            # 防呆：如果學生沒有 course_id 欄位，幫他建一個
+            if "course_id" not in student:
+                student["course_id"] = []
+                
+            # 將新課程加入陣列 (先確認還沒加過)
+            if new_c_id not in student["course_id"]:
+                student["course_id"].append(new_c_id)
+            break
+
+    save_json(file_path, data)

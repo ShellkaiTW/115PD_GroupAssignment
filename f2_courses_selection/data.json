@@ -1,0 +1,2553 @@
+{
+  "students": [
+    {
+      "student_id": "114830025",
+      "name": "葉家瑋",
+      "department": "材資二甲",
+      "course_id": [
+        "CS101",
+        "MS101"
+      ],
+      "activity_id": [
+        "Act08",
+        "Act09"
+      ],
+      "credits_max": "25",
+      "credits_min": "16"
+    },
+    {
+      "student_id": "114590012",
+      "name": "陳冠宇",
+      "department": "資工二甲",
+      "course_id": [],
+      "activity_id": [],
+      "credits_max": "25",
+      "credits_min": "16"
+    },
+    {
+      "student_id": "113710045",
+      "name": "黃郁婷",
+      "department": "電機三乙",
+      "course_id": [],
+      "activity_id": [],
+      "credits_max": "25",
+      "credits_min": "16"
+    },
+    {
+      "student_id": "114830015",
+      "name": "張家豪",
+      "department": "材資二乙",
+      "course_id": [],
+      "activity_id": [],
+      "credits_max": "25",
+      "credits_min": "16"
+    },
+    {
+      "student_id": "115590003",
+      "name": "吳柏翰",
+      "department": "資工一甲",
+      "course_id": [],
+      "activity_id": [],
+      "credits_max": "25",
+      "credits_min": "16"
+    },
+    {
+      "student_id": "112710022",
+      "name": "李佳穎",
+      "department": "電機四甲",
+      "course_id": [],
+      "activity_id": [],
+      "credits_max": "25",
+      "credits_min": "9"
+    },
+    {
+      "student_id": "114320018",
+      "name": "王思彤",
+      "department": "機電二乙",
+      "course_id": [],
+      "activity_id": [],
+      "credits_max": "25",
+      "credits_min": "16"
+    },
+    {
+      "student_id": "113830033",
+      "name": "劉韋廷",
+      "department": "材資三甲",
+      "course_id": [],
+      "activity_id": [],
+      "credits_max": "25",
+      "credits_min": "16"
+    },
+    {
+      "student_id": "114590027",
+      "name": "蔡宇軒",
+      "department": "資工二乙",
+      "course_id": [],
+      "activity_id": [],
+      "credits_max": "25",
+      "credits_min": "16"
+    },
+    {
+      "student_id": "115320005",
+      "name": "楊子萱",
+      "department": "機電一甲",
+      "course_id": [],
+      "activity_id": [],
+      "credits_max": "25",
+      "credits_min": "16"
+    },
+    {
+      "student_id": "113710031",
+      "name": "趙建宏",
+      "department": "電機三甲",
+      "course_id": [],
+      "activity_id": [],
+      "credits_max": "25",
+      "credits_min": "16"
+    },
+    {
+      "student_id": "114830042",
+      "name": "孫詩涵",
+      "department": "材資二甲",
+      "course_id": [],
+      "activity_id": [],
+      "credits_max": "25",
+      "credits_min": "16"
+    },
+    {
+      "student_id": "112590011",
+      "name": "周杰倫",
+      "department": "資工四乙",
+      "course_id": [],
+      "activity_id": [],
+      "credits_max": "25",
+      "credits_min": "9"
+    },
+    {
+      "student_id": "114710014",
+      "name": "吳宜蓁",
+      "department": "電機二甲",
+      "course_id": [],
+      "activity_id": [],
+      "credits_max": "25",
+      "credits_min": "16"
+    },
+    {
+      "student_id": "115830008",
+      "name": "鄭博文",
+      "department": "材資一乙",
+      "course_id": [],
+      "activity_id": [],
+      "credits_max": "25",
+      "credits_min": "16"
+    },
+    {
+      "student_id": "113590039",
+      "name": "林柏宇",
+      "department": "資工三甲",
+      "course_id": [],
+      "activity_id": [],
+      "credits_max": "25",
+      "credits_min": "16"
+    },
+    {
+      "student_id": "114320021",
+      "name": "郭子安",
+      "department": "機電二甲",
+      "course_id": [],
+      "activity_id": [],
+      "credits_max": "25",
+      "credits_min": "16"
+    },
+    {
+      "student_id": "112830019",
+      "name": "邱品睿",
+      "department": "材資四乙",
+      "course_id": [],
+      "activity_id": [],
+      "credits_max": "25",
+      "credits_min": "9"
+    },
+    {
+      "student_id": "114710025",
+      "name": "洪佳慧",
+      "department": "電機二乙",
+      "course_id": [],
+      "activity_id": [],
+      "credits_max": "25",
+      "credits_min": "16"
+    },
+    {
+      "student_id": "115590016",
+      "name": "許家瑜",
+      "department": "資工一乙",
+      "course_id": [],
+      "activity_id": [],
+      "credits_max": "25",
+      "credits_min": "16"
+    }
+  ],
+  "courses": [
+    {
+      "course_id": "EE101",
+      "course_name": "基本電學",
+      "credits": 3,
+      "teacher": "劉教授",
+      "member_limit": 50,
+      "enrolled": 0,
+      "class_time": [
+        "34",
+        "35"
+      ],
+      "class_room": "綜科103",
+      "is_required": 0
+    },
+    {
+      "course_id": "CS101",
+      "course_name": "Python程式設計",
+      "credits": 3,
+      "teacher": "張教授",
+      "member_limit": 50,
+      "enrolled": 0,
+      "class_time": [
+        "12",
+        "13",
+        "14"
+      ],
+      "class_room": "綜科104",
+      "is_required": 1
+    },
+    {
+      "course_id": "MS101",
+      "course_name": "材料科學導論",
+      "credits": 3,
+      "teacher": "林教授",
+      "member_limit": 55,
+      "enrolled": 0,
+      "class_time": [
+        "22",
+        "23",
+        "24"
+      ],
+      "class_room": "綜科205",
+      "is_required": 1
+    },
+    {
+      "course_id": "MA101",
+      "course_name": "工程數學",
+      "credits": 3,
+      "teacher": "李教授",
+      "member_limit": 60,
+      "enrolled": 0,
+      "class_time": [
+        "46",
+        "47",
+        "48"
+      ],
+      "class_room": "綜科224",
+      "is_required": 1
+    },
+    {
+      "course_id": "PH101",
+      "course_name": "普通物理",
+      "credits": 3,
+      "teacher": "吳教授",
+      "member_limit": 70,
+      "enrolled": 0,
+      "class_time": [
+        "51",
+        "52",
+        "53"
+      ],
+      "class_room": "綜科327",
+      "is_required": 1
+    },
+    {
+      "course_id": "CH101",
+      "course_name": "普通化學",
+      "credits": 3,
+      "teacher": "蔡教授",
+      "member_limit": 70,
+      "enrolled": 0,
+      "class_time": [
+        "16",
+        "17",
+        "18"
+      ],
+      "class_room": "共科111",
+      "is_required": 1
+    },
+    {
+      "course_id": "CS201",
+      "course_name": "資料結構",
+      "credits": 3,
+      "teacher": "陳教授",
+      "member_limit": 50,
+      "enrolled": 0,
+      "class_time": [
+        "36",
+        "37",
+        "38"
+      ],
+      "class_room": "共科312",
+      "is_required": 1
+    },
+    {
+      "course_id": "MS202",
+      "course_name": "材料熱力學",
+      "credits": 3,
+      "teacher": "黃教授",
+      "member_limit": 45,
+      "enrolled": 0,
+      "class_time": [
+        "25",
+        "26",
+        "27"
+      ],
+      "class_room": "科研231",
+      "is_required": 1
+    },
+    {
+      "course_id": "GE101",
+      "course_name": "大學國文",
+      "credits": 2,
+      "teacher": "楊教授",
+      "member_limit": 60,
+      "enrolled": 0,
+      "class_time": [
+        "41",
+        "42"
+      ],
+      "class_room": "科研232",
+      "is_required": 1
+    },
+    {
+      "course_id": "EE201",
+      "course_name": "電子學",
+      "credits": 3,
+      "teacher": "鄭教授",
+      "member_limit": 45,
+      "enrolled": 0,
+      "class_time": [
+        "56",
+        "57",
+        "58"
+      ],
+      "class_room": "科研334",
+      "is_required": 1
+    }
+  ],
+  "activities": [
+    {
+      "activity_id": "Act01",
+      "activity_name": "程式設計讀書會",
+      "organizer": "北科大程式設計社",
+      "member_limit": 40,
+      "enrolled": 0,
+      "class_time": [
+        "45",
+        "46"
+      ],
+      "class_room": "共科411",
+      "date_from": 20261022,
+      "date_due": 20261217
+    },
+    {
+      "activity_id": "Act02",
+      "activity_name": "AI與深度學習實戰講座",
+      "organizer": "資訊工程系學會",
+      "member_limit": 150,
+      "enrolled": 0,
+      "class_time": [
+        "36",
+        "37"
+      ],
+      "class_room": "科研B2國際會議廳",
+      "date_from": 20261028,
+      "date_due": 20261028
+    },
+    {
+      "activity_id": "Act03",
+      "activity_name": "半導體製程專班招生說明會",
+      "organizer": "半導體製程與設備學位學程",
+      "member_limit": 80,
+      "enrolled": 0,
+      "class_time": [
+        "23",
+        "24"
+      ],
+      "class_room": "科研231",
+      "date_from": 20261027,
+      "date_due": 20261027
+    },
+    {
+      "activity_id": "Act04",
+      "activity_name": "新起點國際交換生留學講座",
+      "organizer": "國際事務處",
+      "member_limit": 90,
+      "enrolled": 0,
+      "class_time": [
+        "53",
+        "54"
+      ],
+      "class_room": "六教哈佛講堂",
+      "date_from": 20261030,
+      "date_due": 20261030
+    },
+    {
+      "activity_id": "Act05",
+      "activity_name": "PBL創新設計思考工作坊",
+      "organizer": "教務處教學資源中心",
+      "member_limit": 48,
+      "enrolled": 0,
+      "class_time": [
+        "15",
+        "16"
+      ],
+      "class_room": "二教103",
+      "date_from": 20261102,
+      "date_due": 20261123
+    },
+    {
+      "activity_id": "Act06",
+      "activity_name": "開源軟體與Git版本控制研習",
+      "organizer": "計算機與網路中心",
+      "member_limit": 60,
+      "enrolled": 0,
+      "class_time": [
+        "27",
+        "28"
+      ],
+      "class_room": "六教424",
+      "date_from": 20261103,
+      "date_due": 20261117
+    },
+    {
+      "activity_id": "Act07",
+      "activity_name": "英語即席口譯模擬實務坊",
+      "organizer": "應用英文系",
+      "member_limit": 40,
+      "enrolled": 0,
+      "class_time": [
+        "33",
+        "34"
+      ],
+      "class_room": "共科401",
+      "date_from": 20261104,
+      "date_due": 20261125
+    },
+    {
+      "activity_id": "Act08",
+      "activity_name": "3D列印與雷射切割創客體驗營",
+      "organizer": "文化事業發展系",
+      "member_limit": 25,
+      "enrolled": 0,
+      "class_time": [
+        "47",
+        "48"
+      ],
+      "class_room": "共科615",
+      "date_from": 20261105,
+      "date_due": 20261119
+    },
+    {
+      "activity_id": "Act09",
+      "activity_name": "延展實境XR互動媒體體驗展",
+      "organizer": "互動設計系",
+      "member_limit": 35,
+      "enrolled": 0,
+      "class_time": [
+        "55",
+        "56"
+      ],
+      "class_room": "光華402",
+      "date_from": 20261106,
+      "date_due": 20261120
+    },
+    {
+      "activity_id": "Act10",
+      "activity_name": "校園黑客松競賽隊伍說明會",
+      "organizer": "電資學院",
+      "member_limit": 150,
+      "enrolled": 0,
+      "class_time": [
+        "17",
+        "18"
+      ],
+      "class_room": "先鋒303階梯教室",
+      "date_from": 20261109,
+      "date_due": 20261109
+    },
+    {
+      "activity_id": "Act11",
+      "activity_name": "全英語EMI簡報表達訓練營",
+      "organizer": "雙語化學習推動中心",
+      "member_limit": 55,
+      "enrolled": 0,
+      "class_time": [
+        "25",
+        "26"
+      ],
+      "class_room": "共科714",
+      "date_from": 20261110,
+      "date_due": 20261201
+    },
+    {
+      "activity_id": "Act12",
+      "activity_name": "資訊安全與CTF攻防演練社課",
+      "organizer": "資安研究社",
+      "member_limit": 60,
+      "enrolled": 0,
+      "class_time": [
+        "3a",
+        "3b"
+      ],
+      "class_room": "共科313",
+      "date_from": 20261111,
+      "date_due": 20261216
+    },
+    {
+      "activity_id": "Act13",
+      "activity_name": "科技業履歷健診與模擬面試",
+      "organizer": "學務處職涯發展中心",
+      "member_limit": 80,
+      "enrolled": 0,
+      "class_time": [
+        "43",
+        "44"
+      ],
+      "class_room": "三教203",
+      "date_from": 20261112,
+      "date_due": 20261112
+    },
+    {
+      "activity_id": "Act14",
+      "activity_name": "桌球社期中友誼積分賽",
+      "organizer": "桌球社",
+      "member_limit": 50,
+      "enrolled": 0,
+      "class_time": [
+        "62",
+        "63",
+        "64"
+      ],
+      "class_room": "中正館B1桌球室",
+      "date_from": 20261114,
+      "date_due": 20261114
+    },
+    {
+      "activity_id": "Act15",
+      "activity_name": "秋季校園民歌音樂晚會",
+      "organizer": "采音吉他社",
+      "member_limit": 350,
+      "enrolled": 0,
+      "class_time": [
+        "5a",
+        "5b",
+        "5c"
+      ],
+      "class_room": "綜科1F世雄感恩演藝廳",
+      "date_from": 20261120,
+      "date_due": 20261120
+    },
+    {
+      "activity_id": "Act16",
+      "activity_name": "永續綠建築與都市設計論壇",
+      "organizer": "建築系學會",
+      "member_limit": 100,
+      "enrolled": 0,
+      "class_time": [
+        "13",
+        "14"
+      ],
+      "class_room": "設計館853演講廳",
+      "date_from": 20261123,
+      "date_due": 20261123
+    },
+    {
+      "activity_id": "Act17",
+      "activity_name": "高分子材料產學研發座談會",
+      "organizer": "分子科學與工程系",
+      "member_limit": 55,
+      "enrolled": 0,
+      "class_time": [
+        "22",
+        "23"
+      ],
+      "class_room": "分子2F演講廳",
+      "date_from": 20261124,
+      "date_due": 20261124
+    },
+    {
+      "activity_id": "Act18",
+      "activity_name": "智慧機器人ROS系統實作坊",
+      "organizer": "機械工程系學會",
+      "member_limit": 60,
+      "enrolled": 0,
+      "class_time": [
+        "37",
+        "38"
+      ],
+      "class_room": "綜科115",
+      "date_from": 20261125,
+      "date_due": 20261209
+    },
+    {
+      "activity_id": "Act19",
+      "activity_name": "英語戲劇冬季公演彩排",
+      "organizer": "應用英文系學會",
+      "member_limit": 70,
+      "enrolled": 0,
+      "class_time": [
+        "4a",
+        "4b"
+      ],
+      "class_room": "共科715",
+      "date_from": 20261203,
+      "date_due": 20261217
+    },
+    {
+      "activity_id": "Act20",
+      "activity_name": "計算機程式設計期末專題發表會",
+      "organizer": "資訊工程系",
+      "member_limit": 160,
+      "enrolled": 0,
+      "class_time": [
+        "56",
+        "57",
+        "58"
+      ],
+      "class_room": "綜科B1第二演講廳",
+      "date_from": 20261225,
+      "date_due": 20261225
+    }
+  ],
+  "classrooms": {
+    "第一教學大樓": {
+      "一教101": {
+        "capacity": 60,
+        "equipment": [
+          "E化講桌",
+          "投影機",
+          "銀幕",
+          "白板/黑板"
+        ]
+      },
+      "一教301": {
+        "capacity": 60,
+        "equipment": [
+          "E化講桌",
+          "投影機",
+          "銀幕",
+          "白板/黑板"
+        ]
+      },
+      "一教302": {
+        "capacity": 60,
+        "equipment": [
+          "E化講桌",
+          "投影機",
+          "銀幕",
+          "白板/黑板"
+        ]
+      },
+      "一教303": {
+        "capacity": 60,
+        "equipment": [
+          "E化講桌",
+          "投影機",
+          "銀幕",
+          "白板/黑板"
+        ]
+      },
+      "一教多功能教室": {
+        "capacity": 60,
+        "equipment": [
+          "投影機",
+          "銀幕",
+          "活動式桌椅",
+          "無線網路"
+        ]
+      },
+      "視聽中心語言教室": {
+        "capacity": 60,
+        "equipment": [
+          "語言教學設備",
+          "投影機",
+          "銀幕",
+          "無線網路"
+        ]
+      }
+    },
+    "第二教學大樓": {
+      "二教103": {
+        "capacity": 48,
+        "equipment": [
+          "PBL分組討論設備",
+          "E化講桌",
+          "投影機",
+          "銀幕"
+        ]
+      },
+      "二教105": {
+        "capacity": 48,
+        "equipment": [
+          "PBL分組討論設備",
+          "E化講桌",
+          "投影機",
+          "銀幕"
+        ]
+      },
+      "二教201": {
+        "capacity": 70,
+        "equipment": [
+          "E化講桌",
+          "投影機",
+          "銀幕",
+          "黑板/白板"
+        ]
+      },
+      "二教202": {
+        "capacity": 56,
+        "equipment": [
+          "E化講桌",
+          "投影機",
+          "銀幕",
+          "黑板/白板"
+        ]
+      },
+      "二教203": {
+        "capacity": 56,
+        "equipment": [
+          "E化講桌",
+          "投影機",
+          "銀幕",
+          "黑板/白板"
+        ]
+      },
+      "二教204": {
+        "capacity": 50,
+        "equipment": [
+          "E化講桌",
+          "投影機",
+          "銀幕",
+          "黑板/白板"
+        ]
+      },
+      "二教205": {
+        "capacity": 56,
+        "equipment": [
+          "E化講桌",
+          "投影機",
+          "銀幕",
+          "黑板/白板"
+        ]
+      },
+      "二教206": {
+        "capacity": 56,
+        "equipment": [
+          "E化講桌",
+          "投影機",
+          "銀幕",
+          "黑板/白板"
+        ]
+      },
+      "二教207": {
+        "capacity": 75,
+        "equipment": [
+          "E化講桌",
+          "投影機",
+          "銀幕",
+          "黑板/白板"
+        ]
+      },
+      "二教301": {
+        "capacity": 70,
+        "equipment": [
+          "E化講桌",
+          "投影機",
+          "銀幕",
+          "黑板/白板"
+        ]
+      },
+      "二教302": {
+        "capacity": 56,
+        "equipment": [
+          "E化講桌",
+          "投影機",
+          "銀幕",
+          "黑板/白板"
+        ]
+      },
+      "二教303": {
+        "capacity": 56,
+        "equipment": [
+          "E化講桌",
+          "投影機",
+          "銀幕",
+          "黑板/白板"
+        ]
+      },
+      "二教304": {
+        "capacity": 48,
+        "equipment": [
+          "E化講桌",
+          "投影機",
+          "銀幕",
+          "黑板/白板"
+        ]
+      },
+      "二教305": {
+        "capacity": 56,
+        "equipment": [
+          "E化講桌",
+          "投影機",
+          "銀幕",
+          "黑板/白板"
+        ]
+      },
+      "二教306": {
+        "capacity": 56,
+        "equipment": [
+          "E化講桌",
+          "投影機",
+          "銀幕",
+          "黑板/白板"
+        ]
+      },
+      "二教307": {
+        "capacity": 75,
+        "equipment": [
+          "E化講桌",
+          "投影機",
+          "銀幕",
+          "黑板/白板"
+        ]
+      }
+    },
+    "第三教學大樓": {
+      "三教111": {
+        "capacity": 60,
+        "equipment": [
+          "個人電腦",
+          "E化講桌",
+          "投影機",
+          "銀幕"
+        ]
+      },
+      "三教201": {
+        "capacity": 60,
+        "equipment": [
+          "E化講桌",
+          "投影機",
+          "銀幕",
+          "黑板/白板"
+        ]
+      },
+      "三教203": {
+        "capacity": 90,
+        "equipment": [
+          "E化講桌",
+          "投影機",
+          "銀幕",
+          "黑板/白板"
+        ]
+      },
+      "三教206": {
+        "capacity": 30,
+        "equipment": [
+          "E化講桌",
+          "投影機",
+          "銀幕",
+          "黑板/白板"
+        ]
+      },
+      "三教207": {
+        "capacity": 50,
+        "equipment": [
+          "E化講桌",
+          "投影機",
+          "銀幕",
+          "黑板/白板"
+        ]
+      },
+      "三教208": {
+        "capacity": 60,
+        "equipment": [
+          "E化講桌",
+          "投影機",
+          "銀幕",
+          "黑板/白板"
+        ]
+      },
+      "三教209": {
+        "capacity": 60,
+        "equipment": [
+          "E化講桌",
+          "投影機",
+          "銀幕",
+          "黑板/白板"
+        ]
+      },
+      "三教211": {
+        "capacity": 48,
+        "equipment": [
+          "E化講桌",
+          "投影機",
+          "銀幕",
+          "黑板/白板"
+        ]
+      },
+      "三教301": {
+        "capacity": 60,
+        "equipment": [
+          "E化講桌",
+          "投影機",
+          "銀幕",
+          "黑板/白板"
+        ]
+      },
+      "三教302": {
+        "capacity": 49,
+        "equipment": [
+          "E化講桌",
+          "投影機",
+          "銀幕",
+          "黑板/白板"
+        ]
+      },
+      "三教303": {
+        "capacity": 81,
+        "equipment": [
+          "E化講桌",
+          "投影機",
+          "銀幕",
+          "黑板/白板"
+        ]
+      },
+      "三教306": {
+        "capacity": 50,
+        "equipment": [
+          "E化講桌",
+          "投影機",
+          "銀幕",
+          "黑板/白板"
+        ]
+      },
+      "三教307": {
+        "capacity": 50,
+        "equipment": [
+          "E化講桌",
+          "投影機",
+          "銀幕",
+          "黑板/白板"
+        ]
+      },
+      "三教308": {
+        "capacity": 50,
+        "equipment": [
+          "E化講桌",
+          "投影機",
+          "銀幕",
+          "黑板/白板"
+        ]
+      },
+      "三教309": {
+        "capacity": 50,
+        "equipment": [
+          "E化講桌",
+          "投影機",
+          "銀幕",
+          "黑板/白板"
+        ]
+      },
+      "三教310": {
+        "capacity": 50,
+        "equipment": [
+          "E化講桌",
+          "投影機",
+          "銀幕",
+          "黑板/白板"
+        ]
+      },
+      "三教311": {
+        "capacity": 50,
+        "equipment": [
+          "E化講桌",
+          "投影機",
+          "銀幕",
+          "黑板/白板"
+        ]
+      },
+      "三教401": {
+        "capacity": 56,
+        "equipment": [
+          "E化講桌",
+          "投影機",
+          "銀幕",
+          "黑板/白板"
+        ]
+      },
+      "三教402": {
+        "capacity": 50,
+        "equipment": [
+          "E化講桌",
+          "投影機",
+          "銀幕",
+          "黑板/白板"
+        ]
+      },
+      "三教403": {
+        "capacity": 81,
+        "equipment": [
+          "E化講桌",
+          "投影機",
+          "銀幕",
+          "黑板/白板"
+        ]
+      },
+      "三教406": {
+        "capacity": 50,
+        "equipment": [
+          "E化講桌",
+          "投影機",
+          "銀幕",
+          "黑板/白板"
+        ]
+      },
+      "三教407": {
+        "capacity": 50,
+        "equipment": [
+          "E化講桌",
+          "投影機",
+          "銀幕",
+          "黑板/白板"
+        ]
+      },
+      "三教408": {
+        "capacity": 50,
+        "equipment": [
+          "E化講桌",
+          "投影機",
+          "銀幕",
+          "黑板/白板"
+        ]
+      },
+      "三教409": {
+        "capacity": 65,
+        "equipment": [
+          "E化講桌",
+          "投影機",
+          "銀幕",
+          "黑板/白板"
+        ]
+      },
+      "三教411": {
+        "capacity": 50,
+        "equipment": [
+          "E化講桌",
+          "投影機",
+          "銀幕",
+          "黑板/白板"
+        ]
+      },
+      "三教501": {
+        "capacity": 65,
+        "equipment": [
+          "E化講桌",
+          "投影機",
+          "銀幕",
+          "黑板/白板"
+        ]
+      },
+      "三教502": {
+        "capacity": 25,
+        "equipment": [
+          "E化講桌",
+          "投影機",
+          "銀幕",
+          "黑板/白板"
+        ]
+      },
+      "三教503": {
+        "capacity": 50,
+        "equipment": [
+          "E化講桌",
+          "投影機",
+          "銀幕",
+          "黑板/白板"
+        ]
+      },
+      "三教504": {
+        "capacity": 50,
+        "equipment": [
+          "E化講桌",
+          "投影機",
+          "銀幕",
+          "黑板/白板"
+        ]
+      },
+      "三教505": {
+        "capacity": 50,
+        "equipment": [
+          "E化講桌",
+          "投影機",
+          "銀幕",
+          "黑板/白板"
+        ]
+      }
+    },
+    "第四教學大樓": {
+      "四教101": {
+        "capacity": 56,
+        "equipment": [
+          "E化講桌",
+          "投影機",
+          "銀幕",
+          "黑板/白板"
+        ]
+      },
+      "四教102": {
+        "capacity": 45,
+        "equipment": [
+          "E化講桌",
+          "投影機",
+          "銀幕",
+          "黑板/白板"
+        ]
+      },
+      "四教201": {
+        "capacity": 72,
+        "equipment": [
+          "E化講桌",
+          "投影機",
+          "銀幕",
+          "黑板/白板"
+        ]
+      },
+      "四教202": {
+        "capacity": 45,
+        "equipment": [
+          "E化講桌",
+          "投影機",
+          "銀幕",
+          "黑板/白板"
+        ]
+      },
+      "四教203": {
+        "capacity": 72,
+        "equipment": [
+          "E化講桌",
+          "投影機",
+          "銀幕",
+          "黑板/白板"
+        ]
+      },
+      "四教204": {
+        "capacity": 72,
+        "equipment": [
+          "E化講桌",
+          "投影機",
+          "銀幕",
+          "黑板/白板"
+        ]
+      },
+      "四教302": {
+        "capacity": 45,
+        "equipment": [
+          "E化講桌",
+          "投影機",
+          "銀幕",
+          "黑板/白板"
+        ]
+      },
+      "四教303": {
+        "capacity": 65,
+        "equipment": [
+          "E化講桌",
+          "投影機",
+          "銀幕",
+          "黑板/白板"
+        ]
+      },
+      "四教304": {
+        "capacity": 90,
+        "equipment": [
+          "E化講桌",
+          "投影機",
+          "銀幕",
+          "黑板/白板"
+        ]
+      }
+    },
+    "第五教學大樓(生物科技館)": {
+      "生技館303會議室": {
+        "capacity": 50,
+        "equipment": [
+          "E化講桌",
+          "投影機",
+          "銀幕",
+          "會議桌椅"
+        ]
+      }
+    },
+    "第六教學大樓": {
+      "六教哈佛講堂": {
+        "capacity": 100,
+        "equipment": [
+          "麥克風",
+          "銀幕2",
+          "投影機1",
+          "階梯講堂座椅"
+        ]
+      },
+      "六教224": {
+        "capacity": 30,
+        "equipment": [
+          "E化講桌",
+          "投影機",
+          "銀幕",
+          "黑板/白板"
+        ]
+      },
+      "六教226": {
+        "capacity": 40,
+        "equipment": [
+          "E化講桌",
+          "投影機",
+          "銀幕",
+          "黑板/白板"
+        ]
+      },
+      "六教227": {
+        "capacity": 90,
+        "equipment": [
+          "E化講桌",
+          "投影機",
+          "銀幕",
+          "黑板/白板"
+        ]
+      },
+      "六教325": {
+        "capacity": 70,
+        "equipment": [
+          "E化講桌",
+          "投影機",
+          "銀幕",
+          "黑板/白板"
+        ]
+      },
+      "六教326": {
+        "capacity": 40,
+        "equipment": [
+          "E化講桌",
+          "投影機",
+          "銀幕",
+          "黑板/白板"
+        ]
+      },
+      "六教327": {
+        "capacity": 90,
+        "equipment": [
+          "E化講桌",
+          "投影機",
+          "銀幕",
+          "黑板/白板"
+        ]
+      },
+      "六教424": {
+        "capacity": 60,
+        "equipment": [
+          "Intel Core i5電腦60部",
+          "22吋LCD螢幕",
+          "雷射事務機1部",
+          "E化講桌"
+        ]
+      },
+      "六教426": {
+        "capacity": 35,
+        "equipment": [
+          "E化講桌",
+          "投影機",
+          "銀幕",
+          "黑板/白板"
+        ]
+      },
+      "六教427": {
+        "capacity": 90,
+        "equipment": [
+          "E化講桌",
+          "投影機",
+          "銀幕",
+          "黑板/白板"
+        ]
+      },
+      "六教525": {
+        "capacity": 70,
+        "equipment": [
+          "E化講桌",
+          "投影機",
+          "銀幕",
+          "黑板/白板"
+        ]
+      },
+      "六教526": {
+        "capacity": 40,
+        "equipment": [
+          "E化講桌",
+          "投影機",
+          "銀幕",
+          "黑板/白板"
+        ]
+      },
+      "六教527": {
+        "capacity": 90,
+        "equipment": [
+          "E化講桌",
+          "投影機",
+          "銀幕",
+          "黑板/白板"
+        ]
+      },
+      "六教625": {
+        "capacity": 70,
+        "equipment": [
+          "E化講桌",
+          "投影機",
+          "銀幕",
+          "黑板/白板"
+        ]
+      },
+      "六教626": {
+        "capacity": 40,
+        "equipment": [
+          "E化講桌",
+          "投影機",
+          "銀幕",
+          "黑板/白板"
+        ]
+      },
+      "六教627": {
+        "capacity": 90,
+        "equipment": [
+          "E化講桌",
+          "投影機",
+          "銀幕",
+          "黑板/白板"
+        ]
+      },
+      "六教725": {
+        "capacity": 70,
+        "equipment": [
+          "E化講桌",
+          "投影機",
+          "銀幕",
+          "黑板/白板"
+        ]
+      },
+      "六教726": {
+        "capacity": 35,
+        "equipment": [
+          "E化講桌",
+          "投影機",
+          "銀幕",
+          "黑板/白板"
+        ]
+      },
+      "六教727": {
+        "capacity": 90,
+        "equipment": [
+          "E化講桌",
+          "投影機",
+          "銀幕",
+          "黑板/白板"
+        ]
+      }
+    },
+    "宏裕科技研究大樓(科研大樓)": {
+      "科研B2國際會議廳": {
+        "capacity": 265,
+        "equipment": [
+          "麥克風",
+          "銀幕3",
+          "投影機3",
+          "音響設備"
+        ]
+      },
+      "科研231": {
+        "capacity": 80,
+        "equipment": [
+          "E化講桌",
+          "投影機",
+          "銀幕",
+          "白板"
+        ]
+      },
+      "科研232": {
+        "capacity": 80,
+        "equipment": [
+          "E化講桌",
+          "投影機",
+          "銀幕",
+          "白板"
+        ]
+      },
+      "科研234": {
+        "capacity": 80,
+        "equipment": [
+          "E化講桌",
+          "投影機",
+          "銀幕",
+          "白板"
+        ]
+      },
+      "科研235": {
+        "capacity": 80,
+        "equipment": [
+          "E化講桌",
+          "投影機",
+          "銀幕",
+          "白板"
+        ]
+      },
+      "科研334": {
+        "capacity": 40,
+        "equipment": [
+          "E化講桌",
+          "投影機",
+          "銀幕",
+          "白板"
+        ]
+      },
+      "科研427": {
+        "capacity": 16,
+        "equipment": [
+          "E化講桌",
+          "投影機",
+          "銀幕",
+          "研討桌椅"
+        ]
+      },
+      "科研430": {
+        "capacity": 40,
+        "equipment": [
+          "E化講桌",
+          "投影機",
+          "銀幕",
+          "白板"
+        ]
+      },
+      "科研441": {
+        "capacity": 40,
+        "equipment": [
+          "E化講桌",
+          "投影機",
+          "銀幕",
+          "白板"
+        ]
+      },
+      "科研727": {
+        "capacity": 16,
+        "equipment": [
+          "E化講桌",
+          "投影機",
+          "銀幕",
+          "研討桌椅"
+        ]
+      },
+      "科研734": {
+        "capacity": 40,
+        "equipment": [
+          "E化講桌",
+          "投影機",
+          "銀幕",
+          "白板"
+        ]
+      },
+      "科研824": {
+        "capacity": 40,
+        "equipment": [
+          "E化講桌",
+          "投影機",
+          "銀幕",
+          "白板"
+        ]
+      },
+      "科研825": {
+        "capacity": 40,
+        "equipment": [
+          "E化講桌",
+          "投影機",
+          "銀幕",
+          "白板"
+        ]
+      },
+      "科研1322": {
+        "capacity": 60,
+        "equipment": [
+          "E化講桌",
+          "投影機",
+          "銀幕",
+          "白板"
+        ]
+      }
+    },
+    "共同科館": {
+      "共科B1演講廳(B07影視廳)": {
+        "capacity": 154,
+        "equipment": [
+          "麥克風",
+          "銀幕1",
+          "投影機1",
+          "音響"
+        ]
+      },
+      "共科B1十二甲講堂": {
+        "capacity": 100,
+        "equipment": [
+          "麥克風",
+          "投影機",
+          "銀幕",
+          "音響"
+        ]
+      },
+      "共科111": {
+        "capacity": 60,
+        "equipment": [
+          "Intel Core i5電腦3部",
+          "Raspberry Pi 4共57部",
+          "22吋LCD螢幕",
+          "雷射事務機3部"
+        ]
+      },
+      "共科301-1": {
+        "capacity": 25,
+        "equipment": [
+          "標準橢圓形會議桌",
+          "投影機",
+          "無線網路"
+        ]
+      },
+      "共科302": {
+        "capacity": 50,
+        "equipment": [
+          "E化講桌",
+          "投影機",
+          "銀幕"
+        ]
+      },
+      "共科303A": {
+        "capacity": 40,
+        "equipment": [
+          "E化講桌",
+          "投影機",
+          "銀幕"
+        ]
+      },
+      "共科303C": {
+        "capacity": 40,
+        "equipment": [
+          "E化講桌",
+          "投影機",
+          "銀幕"
+        ]
+      },
+      "共科312": {
+        "capacity": 61,
+        "equipment": [
+          "Intel Core i5電腦61部",
+          "16GB RAM",
+          "22吋LCD螢幕",
+          "廣播教學系統"
+        ]
+      },
+      "共科313": {
+        "capacity": 61,
+        "equipment": [
+          "Intel Core i5電腦61部",
+          "16GB RAM",
+          "22吋LCD螢幕",
+          "廣播教學系統"
+        ]
+      },
+      "共科401": {
+        "capacity": 50,
+        "equipment": [
+          "會議麥克風系統",
+          "講台",
+          "全套即席口譯系統",
+          "即席口譯室2間",
+          "無線耳機",
+          "投影機"
+        ]
+      },
+      "共科403": {
+        "capacity": 40,
+        "equipment": [
+          "個人錄音工作台40組",
+          "LCD螢幕電腦",
+          "教師主控廣播系統",
+          "投影機"
+        ]
+      },
+      "共科411": {
+        "capacity": 41,
+        "equipment": [
+          "Intel Core i5電腦41部",
+          "8GB RAM",
+          "22吋LED螢幕",
+          "廣播教學系統"
+        ]
+      },
+      "共科412": {
+        "capacity": 61,
+        "equipment": [
+          "Intel Core i5電腦61部",
+          "8GB RAM",
+          "22吋LED螢幕",
+          "廣播教學系統"
+        ]
+      },
+      "共科413": {
+        "capacity": 61,
+        "equipment": [
+          "Intel Core i5電腦61部",
+          "8GB RAM",
+          "22吋LCD螢幕",
+          "廣播教學系統"
+        ]
+      },
+      "共科606": {
+        "capacity": 40,
+        "equipment": [
+          "E化講桌",
+          "投影機",
+          "銀幕"
+        ]
+      },
+      "共科606-1": {
+        "capacity": 10,
+        "equipment": [
+          "桌上型電腦",
+          "86吋觸控互動液晶電視",
+          "可滑動折疊梯形桌8張"
+        ]
+      },
+      "共科614": {
+        "capacity": 50,
+        "equipment": [
+          "E化講桌",
+          "活動式長桌",
+          "投影機",
+          "銀幕"
+        ]
+      },
+      "共科615": {
+        "capacity": 30,
+        "equipment": [
+          "雷射切割機",
+          "裁縫機",
+          "考克機",
+          "3D列印機",
+          "實物掃描機",
+          "胸章機",
+          "手繪板",
+          "壓印機"
+        ]
+      },
+      "共科616": {
+        "capacity": 18,
+        "equipment": [
+          "E化講桌",
+          "會議型桌椅",
+          "投影機"
+        ]
+      },
+      "共科617": {
+        "capacity": 25,
+        "equipment": [
+          "數位攝影機",
+          "活動背板",
+          "布幕",
+          "柔光罩",
+          "音控設備"
+        ]
+      },
+      "共科714": {
+        "capacity": 60,
+        "equipment": [
+          "EMI全英語教學設備",
+          "投影機",
+          "銀幕",
+          "無線網路"
+        ]
+      },
+      "共科715": {
+        "capacity": 80,
+        "equipment": [
+          "小型展演舞台",
+          "舞台燈光系統",
+          "階梯式座椅",
+          "投影機"
+        ]
+      },
+      "共科716": {
+        "capacity": 60,
+        "equipment": [
+          "多功能高效能教學投影機",
+          "活動式課桌椅",
+          "無線網路"
+        ]
+      },
+      "共科717": {
+        "capacity": 35,
+        "equipment": [
+          "多功能活動式互動教學設備",
+          "活動式課桌椅",
+          "無線網路"
+        ]
+      },
+      "共科806": {
+        "capacity": 25,
+        "equipment": [
+          "研討桌椅",
+          "投影機",
+          "無線網路"
+        ]
+      },
+      "共科9F 3C工藝教室": {
+        "capacity": 30,
+        "equipment": [
+          "窯爐",
+          "手拉坏",
+          "練土機",
+          "沉澱池"
+        ]
+      },
+      "共科9F複合金工教室": {
+        "capacity": 30,
+        "equipment": [
+          "珠寶桌",
+          "吊鑽",
+          "真空機",
+          "熔金爐",
+          "高溫窯",
+          "脫蠟機"
+        ]
+      }
+    },
+    "綜合科館": {
+      "綜科B1第二演講廳": {
+        "capacity": 180,
+        "equipment": [
+          "麥克風",
+          "銀幕1",
+          "投影機1"
+        ]
+      },
+      "綜科B1第三演講廳": {
+        "capacity": 180,
+        "equipment": [
+          "麥克風",
+          "銀幕1",
+          "投影機1"
+        ]
+      },
+      "綜科B01": {
+        "capacity": 60,
+        "equipment": [
+          "E化講桌",
+          "投影機",
+          "銀幕"
+        ]
+      },
+      "綜科B02": {
+        "capacity": 60,
+        "equipment": [
+          "E化講桌",
+          "投影機",
+          "銀幕"
+        ]
+      },
+      "綜科B16": {
+        "capacity": 60,
+        "equipment": [
+          "電腦與實驗設備",
+          "投影機",
+          "銀幕"
+        ]
+      },
+      "綜科1F世雄感恩演藝廳": {
+        "capacity": 406,
+        "equipment": [
+          "麥克風",
+          "銀幕3",
+          "投影機3",
+          "LED螢幕1",
+          "Steinway鋼琴"
+        ]
+      },
+      "綜科103": {
+        "capacity": 60,
+        "equipment": [
+          "E化講桌",
+          "投影機",
+          "銀幕",
+          "白板"
+        ]
+      },
+      "綜科104": {
+        "capacity": 60,
+        "equipment": [
+          "E化講桌",
+          "投影機",
+          "銀幕",
+          "白板"
+        ]
+      },
+      "綜科105": {
+        "capacity": 60,
+        "equipment": [
+          "E化講桌",
+          "投影機",
+          "銀幕",
+          "白板"
+        ]
+      },
+      "綜科108-1": {
+        "capacity": 50,
+        "equipment": [
+          "E化講桌",
+          "投影機",
+          "銀幕"
+        ]
+      },
+      "綜科110-1": {
+        "capacity": 50,
+        "equipment": [
+          "實驗教學設備",
+          "投影機",
+          "銀幕"
+        ]
+      },
+      "綜科110-2": {
+        "capacity": 50,
+        "equipment": [
+          "實驗教學設備",
+          "投影機",
+          "銀幕"
+        ]
+      },
+      "綜科112": {
+        "capacity": 50,
+        "equipment": [
+          "實驗教學設備",
+          "投影機",
+          "銀幕"
+        ]
+      },
+      "綜科114": {
+        "capacity": 50,
+        "equipment": [
+          "實驗教學設備",
+          "投影機",
+          "銀幕"
+        ]
+      },
+      "綜科115": {
+        "capacity": 65,
+        "equipment": [
+          "麥克風",
+          "銀幕1",
+          "投影機1"
+        ]
+      },
+      "綜科116": {
+        "capacity": 50,
+        "equipment": [
+          "實驗教學設備",
+          "投影機",
+          "銀幕"
+        ]
+      },
+      "綜科119": {
+        "capacity": 50,
+        "equipment": [
+          "實驗教學設備",
+          "投影機",
+          "銀幕"
+        ]
+      },
+      "綜科120": {
+        "capacity": 50,
+        "equipment": [
+          "實驗教學設備",
+          "投影機",
+          "銀幕"
+        ]
+      },
+      "綜科122": {
+        "capacity": 50,
+        "equipment": [
+          "實驗教學設備",
+          "投影機",
+          "銀幕"
+        ]
+      },
+      "綜科123": {
+        "capacity": 50,
+        "equipment": [
+          "實驗教學設備",
+          "投影機",
+          "銀幕"
+        ]
+      },
+      "綜科205": {
+        "capacity": 60,
+        "equipment": [
+          "E化講桌",
+          "投影機",
+          "銀幕"
+        ]
+      },
+      "綜科219-2": {
+        "capacity": 50,
+        "equipment": [
+          "E化講桌",
+          "投影機",
+          "銀幕"
+        ]
+      },
+      "綜科224": {
+        "capacity": 60,
+        "equipment": [
+          "電腦與實驗教學設備",
+          "投影機",
+          "銀幕"
+        ]
+      },
+      "綜科225": {
+        "capacity": 60,
+        "equipment": [
+          "電腦與實驗教學設備",
+          "投影機",
+          "銀幕"
+        ]
+      },
+      "綜科327": {
+        "capacity": 70,
+        "equipment": [
+          "E化講桌",
+          "投影機",
+          "銀幕"
+        ]
+      },
+      "綜科328": {
+        "capacity": 60,
+        "equipment": [
+          "電腦與實驗教學設備",
+          "投影機",
+          "銀幕"
+        ]
+      },
+      "綜科328-1": {
+        "capacity": 50,
+        "equipment": [
+          "電腦與實驗教學設備",
+          "投影機",
+          "銀幕"
+        ]
+      },
+      "綜科408": {
+        "capacity": 60,
+        "equipment": [
+          "E化講桌",
+          "投影機",
+          "銀幕"
+        ]
+      },
+      "綜科418": {
+        "capacity": 60,
+        "equipment": [
+          "E化講桌",
+          "投影機",
+          "銀幕"
+        ]
+      },
+      "綜科428": {
+        "capacity": 50,
+        "equipment": [
+          "實驗教學設備",
+          "投影機",
+          "銀幕"
+        ]
+      },
+      "綜科429": {
+        "capacity": 50,
+        "equipment": [
+          "實驗教學設備",
+          "投影機",
+          "銀幕"
+        ]
+      },
+      "綜科501": {
+        "capacity": 70,
+        "equipment": [
+          "E化講桌",
+          "投影機",
+          "銀幕"
+        ]
+      },
+      "綜科607": {
+        "capacity": 60,
+        "equipment": [
+          "E化講桌",
+          "投影機",
+          "銀幕"
+        ]
+      },
+      "綜科801A": {
+        "capacity": 40,
+        "equipment": [
+          "研討桌椅",
+          "投影機",
+          "銀幕"
+        ]
+      },
+      "綜科802": {
+        "capacity": 50,
+        "equipment": [
+          "E化講桌",
+          "投影機",
+          "銀幕"
+        ]
+      }
+    },
+    "先鋒國際研發大樓": {
+      "先鋒303階梯教室": {
+        "capacity": 165,
+        "equipment": [
+          "E化講桌",
+          "銀幕3",
+          "投影機3",
+          "電視4"
+        ]
+      },
+      "先鋒401": {
+        "capacity": 120,
+        "equipment": [
+          "單人課桌椅",
+          "E化講桌",
+          "銀幕1",
+          "投影機1",
+          "電視4"
+        ]
+      },
+      "先鋒402": {
+        "capacity": 80,
+        "equipment": [
+          "單人課桌椅",
+          "E化講桌",
+          "銀幕1",
+          "投影機1",
+          "電視4"
+        ]
+      },
+      "先鋒403": {
+        "capacity": 48,
+        "equipment": [
+          "PBL分組設備",
+          "單人課桌椅",
+          "E化講桌",
+          "銀幕2",
+          "投影機2",
+          "電視5"
+        ]
+      },
+      "先鋒404": {
+        "capacity": 90,
+        "equipment": [
+          "雙人課桌椅",
+          "E化講桌",
+          "銀幕1",
+          "投影機1",
+          "電視4"
+        ]
+      },
+      "先鋒501": {
+        "capacity": 120,
+        "equipment": [
+          "單人課桌椅",
+          "E化講桌",
+          "銀幕1",
+          "投影機1",
+          "電視4"
+        ]
+      },
+      "先鋒502": {
+        "capacity": 80,
+        "equipment": [
+          "單人課桌椅",
+          "E化講桌",
+          "銀幕1",
+          "投影機1",
+          "電視4"
+        ]
+      },
+      "先鋒503": {
+        "capacity": 90,
+        "equipment": [
+          "雙人課桌椅",
+          "E化講桌",
+          "銀幕1",
+          "投影機1",
+          "電視4"
+        ]
+      },
+      "先鋒504": {
+        "capacity": 80,
+        "equipment": [
+          "雙人課桌椅",
+          "E化講桌",
+          "銀幕1",
+          "投影機1",
+          "電視4"
+        ]
+      },
+      "先鋒601": {
+        "capacity": 72,
+        "equipment": [
+          "PBL分組設備",
+          "單人課桌椅",
+          "E化講桌",
+          "銀幕2",
+          "投影機2",
+          "電視5"
+        ]
+      },
+      "先鋒602": {
+        "capacity": 60,
+        "equipment": [
+          "PBL分組設備",
+          "單人課桌椅",
+          "E化講桌",
+          "銀幕2",
+          "投影機2",
+          "電視5"
+        ]
+      },
+      "先鋒603": {
+        "capacity": 90,
+        "equipment": [
+          "雙人課桌椅",
+          "E化講桌",
+          "銀幕1",
+          "投影機1",
+          "電視4"
+        ]
+      },
+      "先鋒604": {
+        "capacity": 80,
+        "equipment": [
+          "雙人課桌椅",
+          "E化講桌",
+          "銀幕1",
+          "投影機1",
+          "電視4"
+        ]
+      },
+      "先鋒1402": {
+        "capacity": 50,
+        "equipment": [
+          "E化講桌",
+          "投影機",
+          "銀幕"
+        ]
+      }
+    },
+    "設計館": {
+      "設計館B1演講廳": {
+        "capacity": 94,
+        "equipment": [
+          "麥克風",
+          "銀幕1",
+          "投影機1"
+        ]
+      },
+      "設計館201": {
+        "capacity": 50,
+        "equipment": [
+          "E化講桌",
+          "投影機",
+          "銀幕"
+        ]
+      },
+      "設計館207": {
+        "capacity": 50,
+        "equipment": [
+          "E化講桌",
+          "投影機",
+          "銀幕"
+        ]
+      },
+      "設計館251": {
+        "capacity": 50,
+        "equipment": [
+          "製圖/設計桌椅",
+          "投影機",
+          "銀幕"
+        ]
+      },
+      "設計館252": {
+        "capacity": 50,
+        "equipment": [
+          "製圖/設計桌椅",
+          "投影機",
+          "銀幕"
+        ]
+      },
+      "設計館408": {
+        "capacity": 50,
+        "equipment": [
+          "E化講桌",
+          "投影機",
+          "銀幕"
+        ]
+      },
+      "設計館412": {
+        "capacity": 50,
+        "equipment": [
+          "E化講桌",
+          "投影機",
+          "銀幕"
+        ]
+      },
+      "設計館701-1": {
+        "capacity": 30,
+        "equipment": [
+          "研討桌椅",
+          "投影機",
+          "銀幕"
+        ]
+      },
+      "設計館853演講廳": {
+        "capacity": 116,
+        "equipment": [
+          "麥克風",
+          "銀幕1",
+          "投影機1"
+        ]
+      }
+    },
+    "土木館": {
+      "土木館1F電腦教室": {
+        "capacity": 60,
+        "equipment": [
+          "個人電腦",
+          "投影機",
+          "銀幕",
+          "印表機"
+        ]
+      },
+      "土木201": {
+        "capacity": 60,
+        "equipment": [
+          "E化講桌",
+          "投影機",
+          "銀幕"
+        ]
+      },
+      "土木202": {
+        "capacity": 60,
+        "equipment": [
+          "E化講桌",
+          "投影機",
+          "銀幕"
+        ]
+      },
+      "土木206": {
+        "capacity": 50,
+        "equipment": [
+          "E化講桌",
+          "投影機",
+          "銀幕"
+        ]
+      },
+      "土木館5F演講廳": {
+        "capacity": 120,
+        "equipment": [
+          "麥克風",
+          "銀幕1",
+          "投影機1"
+        ]
+      }
+    },
+    "材資館": {
+      "材資館B1會議室": {
+        "capacity": 40,
+        "equipment": [
+          "會議桌椅",
+          "投影機",
+          "銀幕",
+          "麥克風"
+        ]
+      },
+      "材資館2F礦物標本室": {
+        "capacity": 40,
+        "equipment": [
+          "礦物標本展示設備",
+          "投影機",
+          "銀幕"
+        ]
+      },
+      "材資館5F演講廳": {
+        "capacity": 128,
+        "equipment": [
+          "麥克風",
+          "銀幕1",
+          "投影機1"
+        ]
+      }
+    },
+    "化學工程館": {
+      "化工101": {
+        "capacity": 84,
+        "equipment": [
+          "麥克風",
+          "銀幕1",
+          "投影機1",
+          "電化教學設備"
+        ]
+      },
+      "化工102": {
+        "capacity": 60,
+        "equipment": [
+          "E化講桌",
+          "投影機",
+          "銀幕"
+        ]
+      },
+      "化工108": {
+        "capacity": 60,
+        "equipment": [
+          "E化講桌",
+          "投影機",
+          "銀幕"
+        ]
+      },
+      "化工205": {
+        "capacity": 60,
+        "equipment": [
+          "E化講桌",
+          "投影機",
+          "銀幕"
+        ]
+      }
+    },
+    "化學館": {
+      "化學207": {
+        "capacity": 60,
+        "equipment": [
+          "E化講桌",
+          "投影機",
+          "銀幕"
+        ]
+      }
+    },
+    "分子科學與工程館": {
+      "分子B1電化教室": {
+        "capacity": 60,
+        "equipment": [
+          "多媒體電化講桌",
+          "投影機",
+          "銀幕",
+          "麥克風"
+        ]
+      },
+      "分子B1會議室": {
+        "capacity": 30,
+        "equipment": [
+          "會議桌椅",
+          "投影機",
+          "銀幕"
+        ]
+      },
+      "分子1F會議室": {
+        "capacity": 30,
+        "equipment": [
+          "會議桌椅",
+          "投影機",
+          "銀幕"
+        ]
+      },
+      "分子2F演講廳": {
+        "capacity": 60,
+        "equipment": [
+          "麥克風",
+          "銀幕1",
+          "投影機1"
+        ]
+      },
+      "分子2F電化A": {
+        "capacity": 60,
+        "equipment": [
+          "多媒體電化講桌",
+          "投影機",
+          "銀幕"
+        ]
+      },
+      "分子2F電化B": {
+        "capacity": 60,
+        "equipment": [
+          "多媒體電化講桌",
+          "投影機",
+          "銀幕"
+        ]
+      },
+      "分子205": {
+        "capacity": 60,
+        "equipment": [
+          "E化講桌",
+          "投影機",
+          "銀幕"
+        ]
+      }
+    },
+    "光華館": {
+      "光華400": {
+        "capacity": 80,
+        "equipment": [
+          "多功能展演設備",
+          "投影機",
+          "音響系統"
+        ]
+      },
+      "光華401": {
+        "capacity": 40,
+        "equipment": [
+          "數位製造加工設備",
+          "工作台"
+        ]
+      },
+      "光華402": {
+        "capacity": 40,
+        "equipment": [
+          "延展實境(XR)攝影棚設備",
+          "綠幕與追蹤系統"
+        ]
+      },
+      "光華405": {
+        "capacity": 50,
+        "equipment": [
+          "個人電腦",
+          "廣播教學系統",
+          "投影機"
+        ]
+      },
+      "光華409": {
+        "capacity": 50,
+        "equipment": [
+          "E化講桌",
+          "投影機",
+          "銀幕"
+        ]
+      }
+    },
+    "國父百年紀念館": {
+      "國百401": {
+        "capacity": 20,
+        "equipment": [
+          "專業錄音艙",
+          "混音與收音設備"
+        ]
+      },
+      "國百402": {
+        "capacity": 50,
+        "equipment": [
+          "NVIDIA協作電腦工作站",
+          "投影機",
+          "銀幕"
+        ]
+      }
+    },
+    "億光大樓": {
+      "億光405": {
+        "capacity": 60,
+        "equipment": [
+          "E化講桌",
+          "投影機",
+          "銀幕"
+        ]
+      },
+      "億光612": {
+        "capacity": 50,
+        "equipment": [
+          "E化講桌",
+          "投影機",
+          "銀幕"
+        ]
+      },
+      "億光712": {
+        "capacity": 50,
+        "equipment": [
+          "E化講桌",
+          "投影機",
+          "銀幕"
+        ]
+      },
+      "億光1035": {
+        "capacity": 50,
+        "equipment": [
+          "E化講桌",
+          "投影機",
+          "銀幕"
+        ]
+      }
+    },
+    "行政大樓": {
+      "行政3F第一會議室": {
+        "capacity": 25,
+        "equipment": [
+          "麥克風",
+          "銀幕1",
+          "投影機1",
+          "音響"
+        ]
+      },
+      "行政9F會議廳": {
+        "capacity": 100,
+        "equipment": [
+          "麥克風",
+          "銀幕1",
+          "投影機1",
+          "音響"
+        ]
+      }
+    },
+    "中正館(學生活動中心)": {
+      "中正館B1桌球室": {
+        "capacity": 60,
+        "equipment": [
+          "桌球桌6張",
+          "冷氣"
+        ]
+      },
+      "中正館1F中正廳": {
+        "capacity": 2200,
+        "equipment": [
+          "麥克風",
+          "銀幕2",
+          "音響設備",
+          "LED螢幕3"
+        ]
+      },
+      "中正館5F綜合球場": {
+        "capacity": 500,
+        "equipment": [
+          "綜合球場設施",
+          "冷氣"
+        ]
+      }
+    }
+  }
+}
