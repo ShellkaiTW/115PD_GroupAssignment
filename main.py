@@ -2,35 +2,33 @@
 import sys
 from pathlib import Path
 
-# 取得專案根目錄並加入搜尋路徑
 PROJECT_ROOT = Path(__file__).resolve().parent
 sys.path.append(str(PROJECT_ROOT))
 
-# 加入各子模組資料夾，解決跨模組匯入問題
 sys.path.append(str(PROJECT_ROOT / "f1_edit"))
 sys.path.append(str(PROJECT_ROOT / "f1_delete"))
 sys.path.append(str(PROJECT_ROOT / "F1_search"))
 sys.path.append(str(PROJECT_ROOT / "f1_search"))
+sys.path.append(str(PROJECT_ROOT / "f2_courses_selection"))
 sys.path.append(str(PROJECT_ROOT / "f3_timetable"))
 
 from general_fun import clear_screen
 
-# 1. 查詢模組 (Search)
+# F1 查詢模組
 try:
     from F1_search.menu import search_menu
 except ImportError:
     search_menu = None
 
-# 2. 編輯模組 (Edit)
+# F1 新增、編輯、刪除模組
+from f1_add.menu import add_ui
 from f1_edit.edit_menu import edit_menu
-
-# 3. 刪除模組 (Delete)
 from f1_delete.f1_del_model import del_ui
 
-# 4. 新增模組 (Add)
-from f1_add.menu import add_ui
+# F2 加選課程模組
+from f2_courses_selection.menu import system_ui
 
-# 5. F3 個人課表 (Timetable)
+# F3 個人課表模組
 from f3_timetable.timetable_menu import timetable_menu
 
 
@@ -39,17 +37,18 @@ def main():
         clear_screen()
 
         print("\n=========================================")
-        print("    國立臺北科技大學 選課排課系統     ")
+        print("    國立臺北科技大學 選課排課系統")
         print("=========================================")
         print("[1] 查詢模組 (Search)")
         print("[2] 新增模組 (Add)")
         print("[3] 編輯模組 (Edit)")
         print("[4] 刪除模組 (Delete)")
-        print("[5] 個人課表 (Timetable)")
+        print("[5] 加選課程 (Course Selection)")
+        print("[6] 個人課表 (Timetable)")
         print("[0] 結束系統")
         print("=========================================")
 
-        choice = input("請選擇功能代號 (0-5)：").strip()
+        choice = input("請選擇功能代號 (0-6)：").strip()
 
         if choice == "1":
             clear_screen()
@@ -57,7 +56,7 @@ def main():
                 search_menu()
             else:
                 print("【提示】未找到查詢選單，請確認 F1_search/menu.py 是否包含 search_menu()。")
-                input("\n按 Enter 鍵返回主選單...")
+                input("\n按 Enter 返回主選單...")
 
         elif choice == "2":
             clear_screen()
@@ -73,6 +72,11 @@ def main():
 
         elif choice == "5":
             clear_screen()
+            system_ui()
+            input("\n按 Enter 返回主選單...")
+
+        elif choice == "6":
+            clear_screen()
             timetable_menu()
 
         elif choice == "0":
@@ -81,8 +85,8 @@ def main():
             sys.exit(0)
 
         else:
-            print("無效代號，請按 Enter 重新選擇...")
-            input()
+            print("無效代號，請重新選擇。")
+            input("\n按 Enter 返回主選單...")
 
 
 if __name__ == "__main__":
