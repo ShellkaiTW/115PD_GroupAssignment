@@ -23,11 +23,11 @@ def get_credits(data, stu_id, new_c_id):
 
     return credits
 
-def get_max_credits(data, stu_id):
+def get_max_credits(data, stu_id, default):
     students_data = data.get("students", [])
     for student in students_data:
             if student.get("student_id") == stu_id:
-                return student.get("credits_max", [])
+                return int(student.get("credits_max", default))
 
 def check_conflict(data: Dict[str, Any], stu_id: str, new_c_id: str) -> Union[List[str], str]:
 
@@ -41,14 +41,14 @@ def check_conflict(data: Dict[str, Any], stu_id: str, new_c_id: str) -> Union[Li
     c_name_map = build_name_map(courses_data, "course")
     a_name_map = build_name_map(activities_data, "activity")
 
-    if new_c_id not in c_time_map:
-        return f"錯誤：系統中找不到欲加選的課程 {new_c_id}"
-        
     enrolled_courses = get_student_courses(students_data, stu_id)
     enrolled_activities = get_student_actvities(students_data, stu_id)
-    
+        
     if enrolled_courses is None and enrolled_activities is None: # 踩坑：None 不等於 []，所以即使學生未選課也不會觸發
         return f"錯誤：系統中找不到學生 {stu_id}"
+
+    if new_c_id not in c_time_map:
+        return f"錯誤：系統中找不到可加選的課程 {new_c_id}"
 
     if new_c_id in enrolled_courses:
         return f"錯誤：學生 {stu_id} 已加選過課程 {new_c_id}"
@@ -85,7 +85,7 @@ def check_conflict(data: Dict[str, Any], stu_id: str, new_c_id: str) -> Union[Li
     return conflicts
 
 def print_result(data, result, stu_id, credits):
-    max_credits = int(get_max_credits(data, stu_id))
+    max_credits = get_max_credits(data, stu_id, default = 25)
     
     # 成功的情況：result 格式為 [0, 'EE101 基本電學']
     if result and result[0] == 0 and credits[1] <= max_credits:
