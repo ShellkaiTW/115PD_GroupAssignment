@@ -168,9 +168,7 @@ def f3_handle(debug = False) -> int:
         print_feature_list()
         choice = input("請選擇功能代號：").strip()
 
-        if choice == "0":
-            print("返回主選單。")
-            break
+        if choice == "0": break
 
         elif choice == "1":
             # ── 課表端：先註解保護，避免未完成的組員代碼導致主流程崩潰 ──
@@ -182,7 +180,7 @@ def f3_handle(debug = False) -> int:
 
         elif choice == "2":
             # ── 你的空堂端：只交出真·課程詳細清單，完全獨立運行 ──
-            free_srv.main_free_schedule_flow(detailed_courses, True)
+            free_srv.main_free_schedule_flow(detailed_courses)
             input("\n查詢完畢，按下 Enter 繼續...")
             print("\n" + "=" * 45)
 
@@ -193,5 +191,4 @@ def f3_handle(debug = False) -> int:
 
 
 if __name__ == "__main__":
-    # 本地測試時可直接切換成 "testData.json"
     f3_handle()
