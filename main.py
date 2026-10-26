@@ -3,8 +3,8 @@ import sys
 from pathlib import Path
 
 PROJECT_ROOT = Path(__file__).resolve().parent
-sys.path.append(str(PROJECT_ROOT))
 
+sys.path.append(str(PROJECT_ROOT))
 sys.path.append(str(PROJECT_ROOT / "f1_edit"))
 sys.path.append(str(PROJECT_ROOT / "f1_delete"))
 sys.path.append(str(PROJECT_ROOT / "F1_search"))
@@ -31,6 +31,9 @@ from f2_courses_selection.menu import system_ui
 # F3 個人課表模組
 from f3_timetable.timetable_menu import timetable_menu
 
+# F3 空堂查詢控制器
+from f3_timetable.f3_featureHandle import f3_handle
+
 
 def main():
     while True:
@@ -45,17 +48,18 @@ def main():
         print("[4] 刪除模組 (Delete)")
         print("[5] 加選課程 (Course Selection)")
         print("[6] 個人課表 (Timetable)")
+        print("[7] 空堂與時段查詢 (Free Slot)")
         print("[0] 結束系統")
         print("=========================================")
 
-        choice = input("請選擇功能代號 (0-6)：").strip()
+        choice = input("請選擇功能代號 (0-7)：").strip()
 
         if choice == "1":
             clear_screen()
             if search_menu:
                 search_menu()
             else:
-                print("【提示】未找到查詢選單，請確認 F1_search/menu.py 是否包含 search_menu()。")
+                print("【提示】未找到查詢選單，請確認 F1_search/menu.py。")
                 input("\n按 Enter 返回主選單...")
 
         elif choice == "2":
@@ -79,6 +83,11 @@ def main():
             clear_screen()
             timetable_menu()
 
+        elif choice == "7":
+            clear_screen()
+            f3_handle()
+            input("\n按 Enter 返回主選單...")
+
         elif choice == "0":
             clear_screen()
             print("系統已安全關閉，感謝使用！")
@@ -91,3 +100,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+
