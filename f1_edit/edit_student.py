@@ -51,7 +51,7 @@ def get_edited_student_data(student_data):
         input_activity_id = input("請輸入活動編號：\n")
 
         if input_activity_id == "":
-            if len(new_course_ids) != 0:
+            if len(new_activity_ids) != 0:
                 break
             else:
                 new_activity_ids = ""
