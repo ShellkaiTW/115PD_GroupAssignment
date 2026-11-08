@@ -1,0 +1,148 @@
+{
+  "students": [
+    {
+      "student_id": "F3TEST001",
+      "name": "陳學生",
+      "department": "資工一甲",
+      "course_id": [
+        "F3C001",
+        "F3C002",
+        "F3C003"
+      ],
+      "activity_id": [
+        "F3A001",
+        "F3A999"
+      ],
+      "credits_max": "25",
+      "credits_min": "16"
+    },
+    {
+      "student_id": "F3TEST002",
+      "name": "沒有選課學生",
+      "department": "資工一甲",
+      "course_id": [],
+      "activity_id": [],
+      "credits_max": "25",
+      "credits_min": "0"
+    }
+  ],
+  "courses": [
+    {
+      "course_id": "F3C001",
+      "course_name": "星期一上午課程",
+      "credits": 3,
+      "teacher": "王老師",
+      "member_limit": 40,
+      "enrolled": 1,
+      "class_time": [
+        "11",
+        "12"
+      ],
+      "class_room": "測試教室101",
+      "is_required": 1
+    },
+    {
+      "course_id": "F3C002",
+      "course_name": "星期一下午課程",
+      "credits": 2,
+      "teacher": "李老師",
+      "member_limit": 40,
+      "enrolled": 1,
+      "class_time": [
+        "17",
+        "18"
+      ],
+      "class_room": "測試教室102",
+      "is_required": 0
+    },
+    {
+      "course_id": "F3C003",
+      "course_name": "星期二課程",
+      "credits": 3,
+      "teacher": "陳老師",
+      "member_limit": 40,
+      "enrolled": 1,
+      "class_time": [
+        "21",
+        "22"
+      ],
+      "class_room": "測試教室201",
+      "is_required": 1
+    },
+    {
+      "course_id": "F3C004",
+      "course_name": "星期三課程",
+      "credits": 2,
+      "teacher": "林老師",
+      "member_limit": 40,
+      "enrolled": 1,
+      "class_time": [
+        "31",
+        "32"
+      ],
+      "class_room": "測試教室202",
+      "is_required": 0
+    },
+    {
+      "course_id": "F3C005",
+      "course_name": "星期四課程",
+      "credits": 2,
+      "teacher": "張老師",
+      "member_limit": 40,
+      "enrolled": 1,
+      "class_time": [
+        "41"
+      ],
+      "class_room": "測試教室301",
+      "is_required": 0
+    },
+    {
+      "course_id": "F3C006",
+      "course_name": "星期五課程",
+      "credits": 3,
+      "teacher": "黃老師",
+      "member_limit": 40,
+      "enrolled": 1,
+      "class_time": [
+        "51",
+        "52"
+      ],
+      "class_room": "測試教室302",
+      "is_required": 1
+    },
+    {
+      "course_id": "F3C007",
+      "course_name": "星期日課程",
+      "credits": 1,
+      "teacher": "周老師",
+      "member_limit": 40,
+      "enrolled": 1,
+      "class_time": [
+        "71",
+        "7a"
+      ],
+      "class_room": "測試教室401",
+      "is_required": 0
+    }
+  ],
+  "activities": [
+    {
+      "activity_id": "F3A001",
+      "activity_name": "星期六社團活動",
+      "organizer": "社團中心",
+      "member_limit": 30,
+      "enrolled": 1,
+      "class_time": [
+        "61",
+        "62"
+      ],
+      "class_room": "活動中心",
+      "date_from": "2026-11-01",
+      "date_due": "2026-12-31"
+    }
+  ],
+  "_test_notes": {
+    "purpose": "F3 測試專用資料；F3TEST001 有七門課與一項活動，F3TEST002 沒有選課或活動。",
+    "important": "F3TEST001 為 9 碼學號，符合 f3_featureHandle.valid_student_id 的格式要求。F3C999 與 F3A999 是不存在代碼，用來測試映射時是否略過不存在資料。"
+  }
+}
