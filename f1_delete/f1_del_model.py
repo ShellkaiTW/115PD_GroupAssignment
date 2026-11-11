@@ -51,14 +51,14 @@ def del_student(mydel: str, data):
             clear_screen()
             return f"已刪除學生 { mydel }"
     clear_screen()
-    return f"未找到學生 {mydel} 或是已被刪除"
+    return f"未找到學生 { mydel } 或是已被刪除"
 
 def del_course(mydel: str, data):
     stu_list = data.get('students',[])
     for student in stu_list:
-        if mydel in student.get('enrolled_class',[]):
+        if mydel in student.get('course_id',[]):
             clear_screen()
-            return f"課程 {mydel} 未刪除，因為有學生已選該課程"
+            return f"課程 { mydel } 未刪除，因為有學生已選該課程"
 
     c_list = data.get('courses',[])
     for i, course in enumerate(c_list):
