@@ -12,6 +12,8 @@ sys.path.append(str(PROJECT_ROOT / "f1_search"))
 sys.path.append(str(PROJECT_ROOT / "f2_courses_selection"))
 sys.path.append(str(PROJECT_ROOT / "f3_timetable"))
 
+sys.path.append(str(PROJECT_ROOT / "f5"))
+
 from general_fun import clear_screen
 
 # F1 查詢模組
@@ -34,6 +36,10 @@ from f3_timetable.timetable_menu import timetable_menu
 # F3 空堂查詢控制器
 from f3_timetable.f3_featureHandle import f3_handle
 
+from f4_cancel.f4_cancel import del_ui as cancel_activity_ui
+
+from f5.f5_menu import run_f5_menu
+
 
 def main():
     while True:
@@ -49,10 +55,12 @@ def main():
         print("[5] 加選課程 (Course Selection)")
         print("[6] 個人課表 (Timetable)")
         print("[7] 空堂與時段查詢 (Free Slot)")
+        print("[8] 活動資料取消 (Cancel Activity)")
+        print("[9] 多條件課程篩選 (Course Filter)")
         print("[0] 結束系統")
         print("=========================================")
 
-        choice = input("請選擇功能代號 (0-7)：").strip()
+        choice = input("請選擇功能代號 (0-9):").strip()
 
         if choice == "1":
             clear_screen()
@@ -87,6 +95,14 @@ def main():
             clear_screen()
             f3_handle()
             input("\n按 Enter 返回主選單...")
+
+        elif choice == "8":
+            clear_screen()
+            cancel_activity_ui()
+
+        elif choice == "9":
+            clear_screen()
+            run_f5_menu()
 
         elif choice == "0":
             clear_screen()
