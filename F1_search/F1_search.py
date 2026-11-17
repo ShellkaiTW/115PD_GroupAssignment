@@ -49,5 +49,32 @@ def student(student_list:list,
         result.append(student)
     return result
 
+def activity(activity_list:list,
+            activity_id:str = None,
+            activity_name:str = None,
+            activity_day:str = None,
+            start_time:str = None,
+            end_time:str = None,
+            activity_type:str = None,
+            site_req:str = None,):
+    result = []
+    for activity in activity_list:
+        if activity_id and activity_id.upper() not in activity.get("activity_id","").upper():
+            continue
+        if activity_name and activity_name.upper() not in activity.get(" activity_name").upper():
+            continue
+        if activity_day and activity_day.upper() not in activity.get("activity_day","").upper():
+            continue 
+        if start_time and start_time.upper() not in activity.get("start_time","").upper():
+            continue 
+        if end_time and end_time.upper() not in activity.get("end_time","").upper():
+            continue
+        if activity_type and activity_type.upper() not in activity.get("activity_type","").upper():
+            continue  
+        if site_req and site_req.upper() not in activity.get("site_req","").upper():
+            continue 
+        result.append(activity)
+    return result
+
 
 
