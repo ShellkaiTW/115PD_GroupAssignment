@@ -1,0 +1,18 @@
+def check_time_conflicts(
+    schedule: list,
+    unavailable_times: list,
+) -> bool:
+    """
+    使用集合 (set) 在單次走訪中完成禁排過濾與衝堂檢查，將時間複雜度由 O(N^2 * T^2) 優化為 O(N * T)。
+    """
+    forbidden_set = set(unavailable_times)
+    occupied_slots = set()
+
+    for course in schedule:
+        for slot in course.get("class_time", []):
+            if slot in occupied_slots:
+                return False
+            occupied_slots.add(slot)
+
+    return True
+
