@@ -23,6 +23,14 @@ def test_status_matched_when_both_not_timed_out():
     assert res["status"] == "matched"
 
 
+def test_status_mismatch_when_schedules_differ():
+    """無超時但雙方解集合不同 -> status 為 mismatch。"""
+    ex = _make_result("exhaustive", [["CS101"], ["CS102"]], timed_out=False)
+    bt = _make_result("backtracking", [["CS101"], ["EE101"]], timed_out=False)
+
+    res = test.verify_consistency(ex, bt)
+    assert res["status"] == "mismatch"
+
 def test_status_when_only_exhaustive_timed_out():
     """情況 2：(True, False) 僅窮舉超時 -> status 為 partial_due_to_timeout。"""
     ex = _make_result("exhaustive", [], timed_out=True)
