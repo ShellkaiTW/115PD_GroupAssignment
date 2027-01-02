@@ -24,16 +24,16 @@ def check_schedule_travel_time(
         room_map: dict[str, str]) -> dict:
     classroom_to_building = lambda classroom : room_map.get(classroom, "")
     segments_data = list().copy()
+    conflict_data = list().copy()
     for ptr in range(len(schedule) - 1):
         prev_class = schedule[ptr]
         next_class = schedule[ptr + 1]
         from_building = classroom_to_building(prev_class["class_room"])
         to_building = classroom_to_building(next_class["class_room"])
-        if from_building == to_building: continue
         time_requied = calc_break_minutes((prev_class.get("class_time", []))[-1], (next_class.get("class_time", []))[0])
-        if time_requied == -1: continue
-        time_need = graph.get(from_building).get(to_building, -1)
-        if (time_need > time_requied) or (time_need == -1): segments_data.append(
+        if time_requied == -1: continue #-1: different days class
+        time_need = 0 if from_building == to_building else graph.get(from_building).get(to_building, -1) #-1: place can't reach
+        if (time_need > time_requied) or (time_need == -1): conflict_data.append(
             {
 
             }
@@ -41,5 +41,5 @@ def check_schedule_travel_time(
 
 
     return {
-        "is_feasible" : len(segments_data) == 0
+        "is_feasible" : len(conflict_data) == 0
     }
